@@ -1,0 +1,1205 @@
+{
+  "meta": {
+    "version": "1.0",
+    "projet": "ParcoursAvenir",
+    "description": "Base de connaissances complète des professions mondiales avec focus Cameroun",
+    "date": "2026-06-24",
+    "auteur": "ParcoursAvenir - EdTech Day Yaoundé 2026"
+  },
+  "domaines": [
+    {
+      "id": "D01",
+      "nom": "Médecine & Santé",
+      "rang": 1,
+      "description": "Diagnostic, traitement, prévention des maladies et promotion de la santé",
+      "professions": [
+        {
+          "id": "P001",
+          "nom": "Médecin Généraliste",
+          "description": "Médecin de premier recours assurant le diagnostic et le traitement des maladies courantes",
+          "niveau_entree": "BAC C ou D / GCE A/L Sciences",
+          "duree_formation": "7 ans (6 ans médecine + 1 an internat)",
+          "diplome": "Doctorat en Médecine (MD)",
+          "opportunites": ["Cliniques privées","Hôpitaux publics","Cabinet libéral","ONG de santé","Médecine humanitaire"],
+          "salaire_cameroun_fcfa": "200 000 - 600 000",
+          "debouches_cameroun": "Forte demande, surtout en zones rurales",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Faculté de Médecine et des Sciences Biomédicales (FMSB) - Université de Yaoundé I", "ville": "Yaoundé"},
+              {"nom": "Faculté de Médecine et des Sciences Pharmaceutiques (FMSP) - Université de Douala", "ville": "Douala"},
+              {"nom": "Faculté des Sciences de la Santé - Université de Buea", "ville": "Buea"},
+              {"nom": "Faculté des Sciences de la Santé Humaine - Université de Ngaoundéré", "ville": "Ngaoundéré"},
+              {"nom": "Faculté des Sciences de la Santé - Université de Maroua", "ville": "Maroua"}
+            ],
+            "prives": [
+              {"nom": "Faculté des Sciences de la Santé - Université des Montagnes", "ville": "Bangangté"},
+              {"nom": "Faculté de Médecine - UCAC (Université Catholique d'Afrique Centrale)", "ville": "Yaoundé"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "Université Cheikh Anta Diop (UCAD) - Médecine", "pays": "Sénégal", "continent": "Afrique"},
+            {"nom": "Université de Bordeaux - Médecine", "pays": "France", "continent": "Europe"},
+            {"nom": "Université Paris Descartes (Paris V)", "pays": "France", "continent": "Europe"},
+            {"nom": "Université de Montréal - Médecine", "pays": "Canada", "continent": "Amérique du Nord"},
+            {"nom": "Université de Lomé - Médecine", "pays": "Togo", "continent": "Afrique"},
+            {"nom": "Université de Tunis El Manar", "pays": "Tunisie", "continent": "Afrique"},
+            {"nom": "Johns Hopkins University", "pays": "USA", "continent": "Amérique du Nord"}
+          ]
+        },
+        {
+          "id": "P002",
+          "nom": "Chirurgien",
+          "description": "Médecin spécialiste pratiquant des interventions chirurgicales (abdomen, orthopédie, neurologie, etc.)",
+          "niveau_entree": "Doctorat en Médecine + concours de spécialité",
+          "duree_formation": "10-12 ans (7 ans médecine + 3-5 ans résidanat chirurgie)",
+          "diplome": "Doctorat en Médecine + DES en Chirurgie",
+          "opportunites": ["Hôpitaux publics et privés","Cliniques chirurgicales","Chirurgie humanitaire","Recherche médicale"],
+          "salaire_cameroun_fcfa": "500 000 - 2 000 000",
+          "debouches_cameroun": "Pénurie critique nationale, très forte demande",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "FMSB - Université de Yaoundé I (résidanat)", "ville": "Yaoundé"},
+              {"nom": "FMSP - Université de Douala (résidanat)", "ville": "Douala"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "Université Paris-Saclay - Chirurgie", "pays": "France", "continent": "Europe"},
+            {"nom": "Université de Liège - Chirurgie", "pays": "Belgique", "continent": "Europe"},
+            {"nom": "Johns Hopkins University", "pays": "USA", "continent": "Amérique du Nord"},
+            {"nom": "Université de Tunis El Manar", "pays": "Tunisie", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P003",
+          "nom": "Pédiatre",
+          "description": "Médecin spécialiste de la santé des enfants de la naissance à l'adolescence",
+          "niveau_entree": "Doctorat en Médecine + résidanat",
+          "duree_formation": "10 ans (7 ans + 3 ans spécialité)",
+          "diplome": "DES en Pédiatrie",
+          "opportunites": ["Hôpitaux pédiatriques","Cliniques privées","ONG santé maternelle et infantile","UNICEF","OMS"],
+          "salaire_cameroun_fcfa": "400 000 - 1 500 000",
+          "debouches_cameroun": "Forte demande (mortalité infantile élevée)",
+          "etablissements_cameroun": {
+            "publics": [{"nom": "FMSB - Université de Yaoundé I", "ville": "Yaoundé"}],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "Université de Lyon - Médecine", "pays": "France", "continent": "Europe"},
+            {"nom": "Université Mohammed V - Pédiatrie", "pays": "Maroc", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P004",
+          "nom": "Gynécologue-Obstétricien",
+          "description": "Spécialiste de la santé de la femme, de la grossesse et de l'accouchement",
+          "niveau_entree": "Doctorat en Médecine + résidanat",
+          "duree_formation": "11 ans",
+          "diplome": "DES en Gynécologie-Obstétrique",
+          "opportunites": ["Maternités","Hôpitaux","Cliniques privées","Planification familiale","ONG"],
+          "salaire_cameroun_fcfa": "500 000 - 1 800 000",
+          "debouches_cameroun": "Très forte demande (mortalité maternelle élevée)",
+          "etablissements_cameroun": {
+            "publics": [{"nom": "FMSB - Université de Yaoundé I", "ville": "Yaoundé"},{"nom": "FMSP - Université de Douala", "ville": "Douala"}],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "Université Paris-Est Créteil", "pays": "France", "continent": "Europe"},
+            {"nom": "Université de Dakar - Gynécologie", "pays": "Sénégal", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P005",
+          "nom": "Psychiatre",
+          "description": "Médecin spécialiste des troubles mentaux et comportementaux",
+          "niveau_entree": "Doctorat en Médecine + résidanat",
+          "duree_formation": "11 ans",
+          "diplome": "DES en Psychiatrie",
+          "opportunites": ["Hôpitaux psychiatriques","Cliniques privées","Cabinets libéraux","Prisons","Armée","ONG santé mentale"],
+          "salaire_cameroun_fcfa": "400 000 - 1 200 000",
+          "debouches_cameroun": "Très peu de spécialistes, demande croissante",
+          "etablissements_cameroun": {
+            "publics": [{"nom": "FMSB - Université de Yaoundé I (Hôpital Jamot)", "ville": "Yaoundé"}],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "Université de Strasbourg - Psychiatrie", "pays": "France", "continent": "Europe"},
+            {"nom": "Université McGill - Psychiatrie", "pays": "Canada", "continent": "Amérique du Nord"}
+          ]
+        },
+        {
+          "id": "P006",
+          "nom": "Cardiologue",
+          "description": "Spécialiste du coeur et du système cardiovasculaire",
+          "niveau_entree": "Doctorat en Médecine + résidanat",
+          "duree_formation": "11-12 ans",
+          "diplome": "DES en Cardiologie",
+          "opportunites": ["Hôpitaux","Centres cardiaques","Recherche","Industrie pharmaceutique","Cabinets privés"],
+          "salaire_cameroun_fcfa": "600 000 - 2 000 000",
+          "debouches_cameroun": "Forte demande, maladies cardiovasculaires en hausse",
+          "etablissements_cameroun": {
+            "publics": [{"nom": "FMSB - Université de Yaoundé I", "ville": "Yaoundé"}],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "Université Paris VI - Pierre et Marie Curie", "pays": "France", "continent": "Europe"},
+            {"nom": "Université de Tunis El Manar", "pays": "Tunisie", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P007",
+          "nom": "Dermatologue",
+          "description": "Médecin spécialiste des maladies de la peau, des cheveux et des ongles",
+          "niveau_entree": "Doctorat en Médecine + résidanat",
+          "duree_formation": "10 ans",
+          "diplome": "DES en Dermatologie",
+          "opportunites": ["Cliniques privées","Hôpitaux","Cosmétique médicale","Industrie pharmaceutique"],
+          "salaire_cameroun_fcfa": "400 000 - 1 500 000",
+          "debouches_cameroun": "Bonne demande (pathologies cutanées tropicales fréquentes)",
+          "etablissements_cameroun": {
+            "publics": [{"nom": "FMSB - Université de Yaoundé I", "ville": "Yaoundé"}],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "Université Paris VII Denis Diderot", "pays": "France", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P008",
+          "nom": "Ophtalmologue",
+          "description": "Spécialiste des maladies des yeux et de la vision",
+          "niveau_entree": "Doctorat en Médecine + résidanat",
+          "duree_formation": "10-11 ans",
+          "diplome": "DES en Ophtalmologie",
+          "opportunites": ["Cliniques ophtalmologiques","Hôpitaux","ONG vision (CBM, Kristen Blind Mission)","Camps chirurgicaux"],
+          "salaire_cameroun_fcfa": "400 000 - 1 500 000",
+          "debouches_cameroun": "Forte demande (cataracte, onchocercose fréquentes)",
+          "etablissements_cameroun": {
+            "publics": [{"nom": "FMSB - Université de Yaoundé I", "ville": "Yaoundé"}],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "Université de Bordeaux - Ophtalmologie", "pays": "France", "continent": "Europe"},
+            {"nom": "Université Cheikh Anta Diop - Ophtalmologie", "pays": "Sénégal", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P009",
+          "nom": "Pharmacien",
+          "description": "Professionnel de santé spécialisé dans les médicaments, leur composition, préparation et délivrance",
+          "niveau_entree": "BAC C ou D / GCE A/L Sciences",
+          "duree_formation": "6 ans",
+          "diplome": "Doctorat en Pharmacie (PharmD)",
+          "opportunites": ["Officines privées","Industrie pharmaceutique","Hôpitaux","Contrôle qualité","Recherche","Grossistes répartiteurs"],
+          "salaire_cameroun_fcfa": "150 000 - 600 000",
+          "debouches_cameroun": "Bonne demande avec croissance du secteur privé pharmaceutique",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Faculté de Médecine et des Sciences Pharmaceutiques - Université de Douala", "ville": "Douala"},
+              {"nom": "FMSB - Université de Yaoundé I (filière Pharmacie)", "ville": "Yaoundé"}
+            ],
+            "prives": [
+              {"nom": "Université des Montagnes - Faculté des Sciences de la Santé - Pharmacie", "ville": "Bangangté"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "Université Paris-Saclay - Pharmacie", "pays": "France", "continent": "Europe"},
+            {"nom": "Université Cheikh Anta Diop - Pharmacie", "pays": "Sénégal", "continent": "Afrique"},
+            {"nom": "Université Hassan II - Pharmacie", "pays": "Maroc", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P010",
+          "nom": "Infirmier(ière) Diplômé(e) d'État",
+          "description": "Professionnel de santé assurant les soins infirmiers aux patients sous prescription médicale",
+          "niveau_entree": "BAC / GCE A/L (Infirmier diplômé d'État) ou BEPC (Infirmier breveté)",
+          "duree_formation": "2 à 3 ans selon le niveau",
+          "diplome": "Diplôme d'État d'Infirmier (DEI) ou Brevet d'Infirmier Diplômé (BID)",
+          "opportunites": ["Hôpitaux publics et privés","Centres de santé","Cliniques","ONG santé","Missions humanitaires","Pharmacies hospitalières"],
+          "salaire_cameroun_fcfa": "80 000 - 250 000",
+          "debouches_cameroun": "Très forte demande et pénurie nationale, surtout en zone rurale",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Centre d'Excellence des Sciences de la Santé (CESAS) - Yaoundé", "ville": "Yaoundé"},
+              {"nom": "Centres de Formation aux Métiers de la Santé (CFMS) - toutes régions", "ville": "Multiple"},
+              {"nom": "École Nationale Supérieure des Sciences de la Santé (ENS3S) - Université de Yaoundé I", "ville": "Yaoundé"}
+            ],
+            "prives": [
+              {"nom": "Institut Supérieur des Sciences et Techniques de la Santé (ISSTS) - Garoua", "ville": "Garoua"},
+              {"nom": "Institut Supérieur des Sciences de la Santé 'le Millénium'", "ville": "Yaoundé"},
+              {"nom": "Plusieurs écoles privées agréées MINSANTE (toutes régions)", "ville": "Multiple"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "IFSI (Instituts de Formation en Soins Infirmiers) - France", "pays": "France", "continent": "Europe"},
+            {"nom": "École de Soins Infirmiers - Université de Lomé", "pays": "Togo", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P011",
+          "nom": "Sage-femme / Maïeuticien(ne)",
+          "description": "Professionnel de santé spécialisé dans le suivi de grossesse, l'accouchement et les soins postnataux",
+          "niveau_entree": "BAC scientifique / GCE A/L",
+          "duree_formation": "3 ans",
+          "diplome": "Diplôme d'État de Sage-Femme",
+          "opportunites": ["Maternités","Centres de santé","ONG santé maternelle","UNICEF","Cabinets privés","Sage-femme libérale"],
+          "salaire_cameroun_fcfa": "100 000 - 300 000",
+          "debouches_cameroun": "Très forte demande (mortalité maternelle élevée au Cameroun)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "École Nationale des Sages-Femmes (CESAS) - Yaoundé", "ville": "Yaoundé"},
+              {"nom": "Écoles des Sages-Femmes dans les CHR régionaux", "ville": "Multiple"}
+            ],
+            "prives": [
+              {"nom": "Multiples écoles privées agréées MINSANTE", "ville": "Multiple"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "École de Maïeutique - Université de Bordeaux", "pays": "France", "continent": "Europe"},
+            {"nom": "École de Sages-Femmes - Université de Lomé", "pays": "Togo", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P012",
+          "nom": "Chirurgien-Dentiste / Dentiste",
+          "description": "Médecin spécialiste des soins dentaires, buccaux et de la chirurgie maxillo-faciale",
+          "niveau_entree": "BAC C ou D / GCE A/L Sciences",
+          "duree_formation": "6 ans",
+          "diplome": "Doctorat en Chirurgie Dentaire / Doctor of Dental Surgery (DDS)",
+          "opportunites": ["Cabinet dentaire privé","Hôpitaux","Cliniques","ONG santé bucco-dentaire","Industrie dentaire"],
+          "salaire_cameroun_fcfa": "200 000 - 1 000 000",
+          "debouches_cameroun": "Bonne demande, très peu de praticiens au Cameroun",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "FMSB - Département Odonto-Stomatologie - Université de Yaoundé I", "ville": "Yaoundé"}
+            ],
+            "prives": [
+              {"nom": "Université des Montagnes - Faculté de Médecine Dentaire", "ville": "Bangangté"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "Université Paris Diderot (Paris VII) - Odontologie", "pays": "France", "continent": "Europe"},
+            {"nom": "Université Laval - Médecine Dentaire", "pays": "Canada", "continent": "Amérique du Nord"},
+            {"nom": "Université Cheikh Anta Diop - Odontologie", "pays": "Sénégal", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P013",
+          "nom": "Kinésithérapeute / Physiothérapeute",
+          "description": "Professionnel de santé pratiquant la rééducation physique et fonctionnelle",
+          "niveau_entree": "BAC / GCE A/L",
+          "duree_formation": "3 à 4 ans",
+          "diplome": "Diplôme d'État de Masseur-Kinésithérapeute",
+          "opportunites": ["Cliniques de rééducation","Hôpitaux","Sport professionnel","Cabinets privés","Centre de convalescence"],
+          "salaire_cameroun_fcfa": "100 000 - 400 000",
+          "debouches_cameroun": "Très peu de praticiens, forte demande croissante",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "INJS - Institut National de la Jeunesse et des Sports - Département Kinésithérapie", "ville": "Yaoundé"}
+            ],
+            "prives": [
+              {"nom": "Quelques instituts paramédicaux privés agréés", "ville": "Yaoundé/Douala"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "IFMK (Instituts de Formation en Masso-Kinésithérapie) - France", "pays": "France", "continent": "Europe"},
+            {"nom": "Université de Dakar - ITES - Kinésithérapie", "pays": "Sénégal", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P014",
+          "nom": "Radiologue / Médecin en Imagerie Médicale",
+          "description": "Médecin spécialiste de l'imagerie médicale (radiographie, échographie, scanner, IRM)",
+          "niveau_entree": "Doctorat en Médecine + résidanat",
+          "duree_formation": "11 ans",
+          "diplome": "DES en Radiodiagnostic et Imagerie Médicale",
+          "opportunites": ["Hôpitaux","Cliniques d'imagerie privées","Centres de radiologie","Téléradiologie"],
+          "salaire_cameroun_fcfa": "500 000 - 2 000 000",
+          "debouches_cameroun": "Très forte demande, très peu de spécialistes",
+          "etablissements_cameroun": {
+            "publics": [{"nom": "FMSB - Université de Yaoundé I", "ville": "Yaoundé"}],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "Université Paris XIII - Imagerie Médicale", "pays": "France", "continent": "Europe"},
+            {"nom": "Université de Liège - Radiologie", "pays": "Belgique", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P015",
+          "nom": "Anesthésiste-Réanimateur",
+          "description": "Médecin spécialiste de l'anesthésie chirurgicale et des soins de réanimation",
+          "niveau_entree": "Doctorat en Médecine + résidanat",
+          "duree_formation": "11 ans",
+          "diplome": "DES en Anesthésie-Réanimation",
+          "opportunites": ["Hôpitaux et cliniques (blocs opératoires)","Soins intensifs","SAMU","Gestion de la douleur"],
+          "salaire_cameroun_fcfa": "500 000 - 2 500 000",
+          "debouches_cameroun": "Pénurie critique, très forte demande nationale",
+          "etablissements_cameroun": {
+            "publics": [{"nom": "FMSB - Université de Yaoundé I", "ville": "Yaoundé"}],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "Université Claude Bernard Lyon 1 - Anesthésie-Réanimation", "pays": "France", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P016",
+          "nom": "Médecin Urgentiste",
+          "description": "Médecin spécialiste de la prise en charge des urgences médicales et traumatologiques",
+          "niveau_entree": "Doctorat en Médecine + résidanat",
+          "duree_formation": "9-10 ans",
+          "diplome": "DES en Médecine d'Urgence",
+          "opportunites": ["Services d'urgence hospitaliers","SAMU","Médecine pré-hospitalière","Médecine de catastrophe"],
+          "salaire_cameroun_fcfa": "400 000 - 1 500 000",
+          "debouches_cameroun": "Très forte demande (services d'urgence souvent insuffisants)",
+          "etablissements_cameroun": {
+            "publics": [{"nom": "FMSB - Université de Yaoundé I", "ville": "Yaoundé"}],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "Université Pierre et Marie Curie - Paris VI", "pays": "France", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P017",
+          "nom": "Vétérinaire",
+          "description": "Médecin des animaux, soins vétérinaires, santé publique animale et sécurité alimentaire",
+          "niveau_entree": "BAC C ou D / GCE A/L Sciences",
+          "duree_formation": "6 ans",
+          "diplome": "Doctorat Vétérinaire (DV)",
+          "opportunites": ["Cabinets vétérinaires","Élevage industriel","Industries agroalimentaires","Inspection sanitaire","Recherche","OIE"],
+          "salaire_cameroun_fcfa": "150 000 - 600 000",
+          "debouches_cameroun": "Bonne demande (secteur élevage très important)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "École des Sciences et Médecine Vétérinaires - Université de Ngaoundéré", "ville": "Ngaoundéré"},
+              {"nom": "FASA - Université de Dschang", "ville": "Dschang"}
+            ],
+            "prives": [
+              {"nom": "Université des Montagnes - Sciences Vétérinaires", "ville": "Bangangté"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "École Nationale Vétérinaire d'Alfort (ENVA) - Paris", "pays": "France", "continent": "Europe"},
+            {"nom": "École Inter-États des Sciences et Médecine Vétérinaires (EISMV) de Dakar", "pays": "Sénégal", "continent": "Afrique"},
+            {"nom": "Université de Liège - Médecine Vétérinaire", "pays": "Belgique", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P018",
+          "nom": "Nutritionniste / Diététicien(ne)",
+          "description": "Spécialiste de l'alimentation et de la nutrition pour la santé et la prévention des maladies",
+          "niveau_entree": "BAC scientifique / GCE A/L",
+          "duree_formation": "3 à 5 ans",
+          "diplome": "Licence ou Master en Nutrition/Diététique",
+          "opportunites": ["Hôpitaux","Sport de haut niveau","Industrie agroalimentaire","ONG nutrition","Restauration collective","Cliniques"],
+          "salaire_cameroun_fcfa": "80 000 - 300 000",
+          "debouches_cameroun": "Demande croissante (malnutrition et maladies métaboliques en hausse)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Département de Biochimie/Nutrition - Université de Yaoundé I", "ville": "Yaoundé"},
+              {"nom": "Faculté des Sciences - Université de Ngaoundéré", "ville": "Ngaoundéré"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "Université de Montpellier - Nutrition", "pays": "France", "continent": "Europe"},
+            {"nom": "Université de Wageningen - Nutrition and Health", "pays": "Pays-Bas", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P019",
+          "nom": "Laborantin / Technicien de Laboratoire Médical",
+          "description": "Technicien réalisant des analyses biologiques, biochimiques et hématologiques pour le diagnostic médical",
+          "niveau_entree": "BAC scientifique / GCE A/L",
+          "duree_formation": "2 à 3 ans",
+          "diplome": "BTS / DUT en Analyses Biologiques et Médicales",
+          "opportunites": ["Laboratoires hospitaliers","Laboratoires d'analyse privés","Industrie pharmaceutique","Santé publique","Recherche"],
+          "salaire_cameroun_fcfa": "80 000 - 200 000",
+          "debouches_cameroun": "Bonne demande dans tout le territoire",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Centres de Formation aux Métiers de la Santé (CFMS) - toutes régions", "ville": "Multiple"},
+              {"nom": "IUT de Ngaoundéré - Génie Biologique", "ville": "Ngaoundéré"}
+            ],
+            "prives": [
+              {"nom": "Plusieurs instituts privés agréés MINSANTE", "ville": "Multiple"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "IUT Bordeaux - Département Génie Biologique", "pays": "France", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P020",
+          "nom": "Orthophoniste",
+          "description": "Spécialiste de la rééducation des troubles du langage, de la parole, de la voix et de la déglutition",
+          "niveau_entree": "BAC scientifique / GCE A/L",
+          "duree_formation": "5 ans",
+          "diplome": "Certificat de Capacité d'Orthophoniste (CCO) / Master en Orthophonie",
+          "opportunites": ["Hôpitaux","Centres de rééducation","Écoles spécialisées","Cabinets libéraux","Centres autisme"],
+          "salaire_cameroun_fcfa": "100 000 - 400 000",
+          "debouches_cameroun": "Très peu de praticiens, forte demande non couverte",
+          "etablissements_cameroun": {
+            "publics": [],
+            "prives": [],
+            "note": "Aucune formation spécifique disponible au Cameroun. Formation à l'étranger indispensable."
+          },
+          "etablissements_etranger": [
+            {"nom": "Université Grenoble Alpes - UFR Médecine (Orthophonie)", "pays": "France", "continent": "Europe"},
+            {"nom": "Université Paris VI - Orthophonie", "pays": "France", "continent": "Europe"},
+            {"nom": "Université de Montréal - Orthophonie", "pays": "Canada", "continent": "Amérique du Nord"},
+            {"nom": "Université de Tunis - Orthophonie", "pays": "Tunisie", "continent": "Afrique"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D02",
+      "nom": "Informatique & Technologies Numériques",
+      "rang": 2,
+      "description": "Conception, développement, sécurité et gestion des systèmes informatiques, réseaux et données",
+      "professions": [
+        {
+          "id": "P021",
+          "nom": "Développeur Web Full-Stack",
+          "description": "Développeur maîtrisant le front-end (interface) et le back-end (serveur/base de données) des applications web",
+          "niveau_entree": "BAC / GCE A/L (idéalement scientifique ou technique)",
+          "duree_formation": "3 à 5 ans",
+          "diplome": "Licence / Master en Informatique / Génie Logiciel",
+          "opportunites": ["Startups","ESN/SSII","Télétravail international","Freelance","Grandes entreprises","Banques","ONG"],
+          "salaire_cameroun_fcfa": "100 000 - 500 000",
+          "debouches_cameroun": "Très forte demande, secteur en forte croissance avec la digitalisation",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Département Informatique - Université de Yaoundé I", "ville": "Yaoundé"},
+              {"nom": "IUT - Université de Douala", "ville": "Douala"},
+              {"nom": "Computer Science Department - Université de Buea", "ville": "Buea"},
+              {"nom": "IUT - Université de Ngaoundéré", "ville": "Ngaoundéré"},
+              {"nom": "Faculté des Sciences - Université de Dschang", "ville": "Dschang"},
+              {"nom": "ENSP - École Nationale Supérieure Polytechnique de Yaoundé", "ville": "Yaoundé"}
+            ],
+            "prives": [
+              {"nom": "Institut Africain d'Informatique (IAI-Cameroun)", "ville": "Yaoundé"},
+              {"nom": "ISTDI (Institut Supérieur des Technologies et du Design Industriel)", "ville": "Douala"},
+              {"nom": "SUP'PTIC", "ville": "Yaoundé"},
+              {"nom": "ISTAG (Institut Supérieur de Technologie Appliquée et de Gestion)", "ville": "Yaoundé"},
+              {"nom": "IFTIC SUP", "ville": "Yaoundé"},
+              {"nom": "HIMS - Higher Institute of Management Sciences", "ville": "Yaoundé"},
+              {"nom": "Citec Higher Institute of Technology and Management (ICTU)", "ville": "Yaoundé"},
+              {"nom": "Institut Universitaire J. NDI SAMBA", "ville": "Yaoundé"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "École 42", "pays": "France", "continent": "Europe"},
+            {"nom": "MIT (Massachusetts Institute of Technology)", "pays": "USA", "continent": "Amérique du Nord"},
+            {"nom": "Carnegie Mellon University", "pays": "USA", "continent": "Amérique du Nord"},
+            {"nom": "EPITECH Africa", "pays": "Sénégal", "continent": "Afrique"},
+            {"nom": "ALX Africa (formation en ligne pan-africaine)", "pays": "Multiple", "continent": "Afrique"},
+            {"nom": "Université Paris-Saclay", "pays": "France", "continent": "Europe"},
+            {"nom": "Andela - formation professionnelle Afrique", "pays": "Nigeria", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P022",
+          "nom": "Ingénieur Réseaux & Télécommunications",
+          "description": "Conception, déploiement, administration et maintenance des réseaux informatiques et systèmes télécoms",
+          "niveau_entree": "BAC C/D/E ou technique / GCE A/L Sciences",
+          "duree_formation": "3 à 5 ans",
+          "diplome": "Licence / Master en Réseaux & Télécommunications",
+          "opportunites": ["Opérateurs télécom (MTN, Orange, Camtel)","Sociétés IT","FAI","Administrations","Freelance"],
+          "salaire_cameroun_fcfa": "150 000 - 600 000",
+          "debouches_cameroun": "Très forte demande (expansion 4G/5G, fibre optique en cours)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ENSP - École Nationale Supérieure Polytechnique de Yaoundé", "ville": "Yaoundé"},
+              {"nom": "IUT - Université de Douala", "ville": "Douala"},
+              {"nom": "École Nationale Supérieure des Postes et Télécommunications (ENSPT)", "ville": "Yaoundé"},
+              {"nom": "Université de Buea - Computer Science & Networks", "ville": "Buea"}
+            ],
+            "prives": [
+              {"nom": "IAI-Cameroun - Filière Réseaux", "ville": "Yaoundé"},
+              {"nom": "IFTIC SUP - Télécommunications", "ville": "Yaoundé"},
+              {"nom": "ISTDI Douala - Réseaux", "ville": "Douala"},
+              {"nom": "SUP'PTIC", "ville": "Yaoundé"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "ESMT - École Supérieure Multinationale des Télécommunications (représentation Yaoundé)", "pays": "Sénégal/Cameroun", "continent": "Afrique"},
+            {"nom": "Télécom Paris", "pays": "France", "continent": "Europe"},
+            {"nom": "INSA Lyon - Télécommunications", "pays": "France", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P023",
+          "nom": "Expert en Cybersécurité",
+          "description": "Protection des systèmes d'information, détection et réponse aux cyberattaques, tests de pénétration",
+          "niveau_entree": "BAC scientifique ou technique / GCE A/L",
+          "duree_formation": "3 à 5 ans + certifications",
+          "diplome": "Master en Cybersécurité + Certifications (CEH, CISSP, OSCP, CompTIA Security+)",
+          "opportunites": ["Banques","Gouvernements","Télécoms","Sociétés IT","Consulting","Freelance (Bug Bounty)"],
+          "salaire_cameroun_fcfa": "200 000 - 800 000",
+          "debouches_cameroun": "Demande très forte, très peu de spécialistes au Cameroun",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ENSP Yaoundé - Filière Sécurité Informatique", "ville": "Yaoundé"}
+            ],
+            "prives": [
+              {"nom": "IAI-Cameroun - Sécurité des Systèmes d'Information", "ville": "Yaoundé"},
+              {"nom": "SUP'PTIC - Cybersécurité", "ville": "Yaoundé"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "IMT Atlantique - Cybersécurité", "pays": "France", "continent": "Europe"},
+            {"nom": "Georgia Institute of Technology - Cybersecurity", "pays": "USA", "continent": "Amérique du Nord"},
+            {"nom": "Carnegie Mellon University - CyLab", "pays": "USA", "continent": "Amérique du Nord"}
+          ]
+        },
+        {
+          "id": "P024",
+          "nom": "Data Scientist / Scientifique des Données",
+          "description": "Analyse de grandes quantités de données pour extraire des insights et construire des modèles prédictifs",
+          "niveau_entree": "Licence en Informatique/Mathématiques/Statistiques",
+          "duree_formation": "5 ans (Licence + Master)",
+          "diplome": "Master en Data Science / Machine Learning / Intelligence des Données",
+          "opportunites": ["Banques","Assurances","Télécoms","Santé","Gouvernements","Startups","Consulting"],
+          "salaire_cameroun_fcfa": "200 000 - 800 000",
+          "debouches_cameroun": "Marché émergent, très forte demande future",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Université de Yaoundé I - Master Informatique option IA/Big Data", "ville": "Yaoundé"},
+              {"nom": "AIMS Cameroun - African Institute for Mathematical Sciences", "ville": "Limbe"}
+            ],
+            "prives": [
+              {"nom": "IAI-Cameroun - Data Science", "ville": "Yaoundé"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "Stanford University - Data Science", "pays": "USA", "continent": "Amérique du Nord"},
+            {"nom": "École Polytechnique - Data Science", "pays": "France", "continent": "Europe"},
+            {"nom": "AIMS (African Institute for Mathematical Sciences)", "pays": "Multiple Afrique", "continent": "Afrique"},
+            {"nom": "Université de Montréal / MILA - ML", "pays": "Canada", "continent": "Amérique du Nord"}
+          ]
+        },
+        {
+          "id": "P025",
+          "nom": "Ingénieur en Intelligence Artificielle",
+          "description": "Conception et développement de systèmes d'IA, modèles d'apprentissage automatique et deep learning",
+          "niveau_entree": "Licence en Informatique/Mathématiques",
+          "duree_formation": "5 à 8 ans",
+          "diplome": "Master / Doctorat en IA / Apprentissage Automatique",
+          "opportunites": ["GAFA (Google, Meta, Amazon)","Startups IA","Recherche académique","Gouvernements","Télécoms","Fintech"],
+          "salaire_cameroun_fcfa": "300 000 - 1 000 000+",
+          "debouches_cameroun": "Marché très émergent, énorme potentiel à venir",
+          "etablissements_cameroun": {
+            "publics": [{"nom": "AIMS Cameroun - Limbe", "ville": "Limbe"}],
+            "prives": [{"nom": "IAI-Cameroun - filières avancées", "ville": "Yaoundé"}]
+          },
+          "etablissements_etranger": [
+            {"nom": "MIT CSAIL", "pays": "USA", "continent": "Amérique du Nord"},
+            {"nom": "Imperial College London - AI", "pays": "Royaume-Uni", "continent": "Europe"},
+            {"nom": "Université de Montréal / MILA", "pays": "Canada", "continent": "Amérique du Nord"},
+            {"nom": "KAIST - Korea Advanced Institute of Science and Technology", "pays": "Corée du Sud", "continent": "Asie"}
+          ]
+        },
+        {
+          "id": "P026",
+          "nom": "Développeur Mobile (iOS / Android)",
+          "description": "Développement d'applications mobiles natives ou cross-platform pour iOS et Android",
+          "niveau_entree": "BAC / GCE A/L scientifique ou technique",
+          "duree_formation": "3 à 5 ans",
+          "diplome": "Licence / Master en Informatique - Génie Logiciel",
+          "opportunites": ["Startups africaines","Sociétés IT","Freelance international","Fintech","Mobile Money","E-commerce"],
+          "salaire_cameroun_fcfa": "100 000 - 500 000",
+          "debouches_cameroun": "Très forte demande (explosion du mobile money et des apps locales)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Université de Yaoundé I - Département Informatique", "ville": "Yaoundé"},
+              {"nom": "Université de Buea - Computer Science", "ville": "Buea"}
+            ],
+            "prives": [
+              {"nom": "IAI-Cameroun", "ville": "Yaoundé"},
+              {"nom": "SUP'PTIC", "ville": "Yaoundé"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "École 42 - Paris / Multiple", "pays": "France", "continent": "Europe"},
+            {"nom": "ALX Africa", "pays": "Pan-africain", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P027",
+          "nom": "Administrateur Systèmes & Bases de Données",
+          "description": "Gestion, maintenance, sécurisation et optimisation des systèmes d'exploitation et bases de données d'entreprise",
+          "niveau_entree": "BAC / GCE A/L",
+          "duree_formation": "3 ans",
+          "diplome": "Licence en Informatique - Administration Systèmes / BTS Informatique",
+          "opportunites": ["Entreprises de toutes tailles","Administrations","Banques","Télécoms","Freelance"],
+          "salaire_cameroun_fcfa": "100 000 - 400 000",
+          "debouches_cameroun": "Forte demande continue dans tous les secteurs",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "IUT - Université de Douala", "ville": "Douala"},
+              {"nom": "IUT - Université de Ngaoundéré", "ville": "Ngaoundéré"}
+            ],
+            "prives": [
+              {"nom": "IAI-Cameroun", "ville": "Yaoundé"},
+              {"nom": "ISTAG", "ville": "Yaoundé"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "IUT Paris-Rives de Seine", "pays": "France", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P028",
+          "nom": "UX/UI Designer (Designer d'Expérience Utilisateur)",
+          "description": "Conception des interfaces graphiques et de l'expérience utilisateur pour applications et sites web",
+          "niveau_entree": "BAC (toute série) / GCE A/L",
+          "duree_formation": "2 à 4 ans",
+          "diplome": "Licence en Design Numérique / UX Design / Bachelor Design",
+          "opportunites": ["Agences digitales","Startups","Grandes entreprises","Freelance","Édition numérique"],
+          "salaire_cameroun_fcfa": "80 000 - 400 000",
+          "debouches_cameroun": "Demande croissante avec la digitalisation des entreprises",
+          "etablissements_cameroun": {
+            "publics": [],
+            "prives": [
+              {"nom": "ISTDI Douala - Design Numérique", "ville": "Douala"},
+              {"nom": "Quelques instituts privés de design numérique", "ville": "Yaoundé"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "Gobelins l'École de l'Image - Paris", "pays": "France", "continent": "Europe"},
+            {"nom": "Parsons School of Design", "pays": "USA", "continent": "Amérique du Nord"},
+            {"nom": "ECOLE des Gobelins Afrique", "pays": "Sénégal", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P029",
+          "nom": "Technicien en Maintenance Informatique",
+          "description": "Installation, maintenance, réparation et assistance technique pour les équipements informatiques et réseaux",
+          "niveau_entree": "BEPC/GCE O/L (CAP) ou BAC technique / GCE A/L",
+          "duree_formation": "1 à 3 ans",
+          "diplome": "CAP / BTS en Maintenance Informatique et Réseaux",
+          "opportunites": ["Entreprises","Administrations","Boutiques informatiques","Sociétés de services IT","Freelance"],
+          "salaire_cameroun_fcfa": "60 000 - 200 000",
+          "debouches_cameroun": "Très forte demande dans tout le pays",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Lycées Techniques (LYTAF, LYTTOP, etc.)", "ville": "Multiple"},
+              {"nom": "Centres de Formation Professionnelle (CFP)", "ville": "Multiple"}
+            ],
+            "prives": [
+              {"nom": "Nombreuses écoles techniques et informatiques privées", "ville": "Multiple"}
+            ]
+          },
+          "etablissements_etranger": []
+        },
+        {
+          "id": "P030",
+          "nom": "Ingénieur DevOps / Cloud",
+          "description": "Intégration des pratiques de développement et d'exploitation pour automatiser les déploiements et gérer l'infrastructure cloud",
+          "niveau_entree": "Licence en Informatique",
+          "duree_formation": "5 ans + certifications cloud (AWS, Azure, GCP)",
+          "diplome": "Master en Informatique / Certifications AWS / Azure / GCP",
+          "opportunites": ["Grandes entreprises tech","Banques","Télécoms","E-commerce","Startups SaaS"],
+          "salaire_cameroun_fcfa": "250 000 - 800 000",
+          "debouches_cameroun": "Marché émergent, très forte demande future",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ENSP Yaoundé - Informatique", "ville": "Yaoundé"}
+            ],
+            "prives": [
+              {"nom": "IAI-Cameroun", "ville": "Yaoundé"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "Université Paris-Saclay - Cloud Computing", "pays": "France", "continent": "Europe"},
+            {"nom": "MIT OpenCourseWare / Coursera - AWS, Azure (en ligne)", "pays": "USA", "continent": "Amérique du Nord"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D03",
+      "nom": "Ingénierie & Génie Civil / Industrie",
+      "rang": 3,
+      "description": "Conception, construction, maintenance des infrastructures, bâtiments et systèmes industriels",
+      "professions": [
+        {
+          "id": "P031",
+          "nom": "Ingénieur Génie Civil",
+          "description": "Conception et supervision de la construction de bâtiments, routes, ponts, barrages, ouvrages d'art",
+          "niveau_entree": "BAC C/D/E ou technique / GCE A/L",
+          "duree_formation": "5 ans",
+          "diplome": "Diplôme d'Ingénieur en Génie Civil",
+          "opportunites": ["BTP","Administrations publiques (MINTP)","Sociétés de construction","Bureaux d'études","ONG","Bailleurs de fonds (BAD, BM)"],
+          "salaire_cameroun_fcfa": "200 000 - 800 000",
+          "debouches_cameroun": "Très forte demande (vaste programme d'infrastructures)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ENSP - École Nationale Supérieure Polytechnique - Université de Yaoundé I", "ville": "Yaoundé"},
+              {"nom": "Université de Ngaoundéré - Département Génie Civil", "ville": "Ngaoundéré"},
+              {"nom": "ENSTP - École Nationale Supérieure des Travaux Publics", "ville": "Yaoundé"}
+            ],
+            "prives": [
+              {"nom": "ISTDI - Douala", "ville": "Douala"},
+              {"nom": "Institut Supérieur du Bâtiment et des Travaux Publics (ISUBTP)", "ville": "Douala"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "École Polytechnique de Paris", "pays": "France", "continent": "Europe"},
+            {"nom": "INSA - Institut National des Sciences Appliquées (multiple villes)", "pays": "France", "continent": "Europe"},
+            {"nom": "Université de Liège - Génie Civil", "pays": "Belgique", "continent": "Europe"},
+            {"nom": "2iE - Institut International d'Ingénierie de l'Eau et de l'Environnement", "pays": "Burkina Faso", "continent": "Afrique"},
+            {"nom": "École Polytechnique de Montréal", "pays": "Canada", "continent": "Amérique du Nord"}
+          ]
+        },
+        {
+          "id": "P032",
+          "nom": "Ingénieur Électrique / Électromécanicien",
+          "description": "Conception, installation et maintenance des systèmes électriques, moteurs et automatismes industriels",
+          "niveau_entree": "BAC C/D/E ou technique / GCE A/L",
+          "duree_formation": "5 ans",
+          "diplome": "Diplôme d'Ingénieur en Génie Électrique",
+          "opportunites": ["AES-Enéo","Industries","Pétrole & Gaz","Construction","Administrations (MINEE)","Électrification rurale"],
+          "salaire_cameroun_fcfa": "200 000 - 700 000",
+          "debouches_cameroun": "Forte demande (électrification rurale, industrie en expansion)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ENSP de Yaoundé - Département Génie Électrique", "ville": "Yaoundé"},
+              {"nom": "ENSET de Douala - Filière Électrotechnique", "ville": "Douala"},
+              {"nom": "ENSET de Bambili - Génie Électrique", "ville": "Bambili"}
+            ],
+            "prives": [
+              {"nom": "ISTDI Douala", "ville": "Douala"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "INSA Lyon - Génie Électrique", "pays": "France", "continent": "Europe"},
+            {"nom": "2iE - Burkina Faso", "pays": "Burkina Faso", "continent": "Afrique"},
+            {"nom": "École Polytechnique de Montréal - Génie Électrique", "pays": "Canada", "continent": "Amérique du Nord"}
+          ]
+        },
+        {
+          "id": "P033",
+          "nom": "Ingénieur Mécanique / Mécanicien Industriel",
+          "description": "Conception, fabrication et maintenance de systèmes mécaniques, machines et équipements industriels",
+          "niveau_entree": "BAC C/D/E ou technique / GCE A/L",
+          "duree_formation": "5 ans",
+          "diplome": "Diplôme d'Ingénieur en Génie Mécanique",
+          "opportunites": ["Industries","Mines","Pétrole & Gaz","Construction navale","Aéronautique","Automobile"],
+          "salaire_cameroun_fcfa": "200 000 - 700 000",
+          "debouches_cameroun": "Bonne demande (secteur industriel et minier en expansion)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ENSP de Yaoundé - Génie Mécanique", "ville": "Yaoundé"},
+              {"nom": "ENSET de Douala - Mécanique industrielle", "ville": "Douala"},
+              {"nom": "ENSET de Bambili", "ville": "Bambili"}
+            ],
+            "prives": [
+              {"nom": "ISTDI Douala", "ville": "Douala"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "ENSAM - Arts et Métiers ParisTech", "pays": "France", "continent": "Europe"},
+            {"nom": "EPFL - École Polytechnique Fédérale de Lausanne", "pays": "Suisse", "continent": "Europe"},
+            {"nom": "Université de Stuttgart - Maschinenbau", "pays": "Allemagne", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P034",
+          "nom": "Architecte",
+          "description": "Conception architecturale de bâtiments résidentiels, commerciaux, industriels et projets urbains",
+          "niveau_entree": "BAC toutes séries (artistique valorisé) / GCE A/L",
+          "duree_formation": "6 ans",
+          "diplome": "Diplôme d'Architecte / HMONP (Habilitation à la Maîtrise d'Œuvre en son Nom Propre)",
+          "opportunites": ["Agences d'architecture","Urbanisme","BTP","Administrations (MINDHU)","Promotion immobilière","Enseignement"],
+          "salaire_cameroun_fcfa": "150 000 - 700 000",
+          "debouches_cameroun": "Bonne demande (construction en forte expansion urbaine)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ENSAU - École Nationale Supérieure d'Architecture et d'Urbanisme - Université de Yaoundé I", "ville": "Yaoundé"}
+            ],
+            "prives": [
+              {"nom": "ESSACA - École Supérieure Spéciale d'Architecture du Cameroun", "ville": "Yaoundé"},
+              {"nom": "Quelques instituts privés d'architecture à Douala", "ville": "Douala"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "École Nationale Supérieure d'Architecture de Paris-Belleville", "pays": "France", "continent": "Europe"},
+            {"nom": "Université de Montréal - École d'Architecture", "pays": "Canada", "continent": "Amérique du Nord"},
+            {"nom": "University of the Witwatersrand - Architecture", "pays": "Afrique du Sud", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P035",
+          "nom": "Topographe / Géomètre-Expert",
+          "description": "Mesure et représentation du terrain, délimitation des propriétés foncières, cartographie et géomatique",
+          "niveau_entree": "BAC C ou D ou technique / GCE A/L",
+          "duree_formation": "3 à 5 ans",
+          "diplome": "BTS / Licence / Master en Topographie / Géomatique",
+          "opportunites": ["Cadastre (MINDCAF)","Administrations foncières","BTP","Mines","Pétrole","Bureaux d'études"],
+          "salaire_cameroun_fcfa": "120 000 - 500 000",
+          "debouches_cameroun": "Forte demande (gestion foncière, nombreux litiges au Cameroun)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ENSTP - Section Topographie - Yaoundé", "ville": "Yaoundé"},
+              {"nom": "Université de Ngaoundéré - Département Géomatique", "ville": "Ngaoundéré"},
+              {"nom": "IUT de Douala - Génie Civil / Topographie", "ville": "Douala"}
+            ],
+            "prives": [
+              {"nom": "Instituts de formation en topographie - Yaoundé", "ville": "Yaoundé"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "ENSG - École Nationale des Sciences Géographiques", "pays": "France", "continent": "Europe"},
+            {"nom": "Université de Liège - Sciences Géographiques", "pays": "Belgique", "continent": "Europe"},
+            {"nom": "2iE - Géomatique et Foncier", "pays": "Burkina Faso", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P036",
+          "nom": "Ingénieur Pétrolier / Gazier",
+          "description": "Exploration, forage, extraction et traitement du pétrole et du gaz naturel",
+          "niveau_entree": "BAC C ou D / GCE A/L Sciences",
+          "duree_formation": "5 ans",
+          "diplome": "Diplôme d'Ingénieur en Génie Pétrolier",
+          "opportunites": ["TotalEnergies","Perenco","SNH","TRADEX","Sociétés de services pétroliers","Off-shore"],
+          "salaire_cameroun_fcfa": "500 000 - 3 000 000",
+          "debouches_cameroun": "Forte demande, secteur pétrolier en expansion (Kribi, Rio Del Rey)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Université de Ngaoundéré - Génie Chimique/Pétrolier", "ville": "Ngaoundéré"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "ENSPM / IFP Énergies nouvelles - Paris", "pays": "France", "continent": "Europe"},
+            {"nom": "Texas A&M University - Petroleum Engineering", "pays": "USA", "continent": "Amérique du Nord"},
+            {"nom": "Institut Africain du Pétrole (IAP)", "pays": "Gabon", "continent": "Afrique"},
+            {"nom": "Université de Stavanger - Petroleum Technology", "pays": "Norvège", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P037",
+          "nom": "Ingénieur Minier / Géologue",
+          "description": "Exploration, extraction et exploitation des ressources minières (or, bauxite, cobalt, etc.)",
+          "niveau_entree": "BAC C ou D / GCE A/L Sciences",
+          "duree_formation": "5 ans",
+          "diplome": "Diplôme d'Ingénieur des Mines / Master en Géologie Minière",
+          "opportunites": ["Sociétés minières","CAPAM","MINIMIDT","Geovic","Sundance Resources","Expertise"],
+          "salaire_cameroun_fcfa": "300 000 - 1 500 000",
+          "debouches_cameroun": "Très forte demande (immenses ressources minières inexploitées)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Université de Yaoundé I - Sciences de la Terre", "ville": "Yaoundé"},
+              {"nom": "Université de Dschang - Sciences de la Terre", "ville": "Dschang"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "École des Mines de Paris (Mines ParisTech)", "pays": "France", "continent": "Europe"},
+            {"nom": "École Polytechnique de Montréal - Génie des Mines", "pays": "Canada", "continent": "Amérique du Nord"},
+            {"nom": "University of Johannesburg - Mining Engineering", "pays": "Afrique du Sud", "continent": "Afrique"},
+            {"nom": "Université de Kinshasa - Géologie/Mines", "pays": "RDC", "continent": "Afrique"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D04",
+      "nom": "Éducation & Enseignement",
+      "rang": 4,
+      "description": "Formation et transmission des savoirs à tous les niveaux du système éducatif camerounais et mondial",
+      "professions": [
+        {
+          "id": "P038",
+          "nom": "Enseignant du Primaire (Instituteur)",
+          "description": "Enseignant des classes de la maternelle jusqu'au CM2 (6-12 ans)",
+          "niveau_entree": "BAC / GCE Advanced Level (Francophones et Anglophones)",
+          "duree_formation": "2 ans",
+          "diplome": "Diplôme d'Instituteur / CAP d'Enseignement du Primaire",
+          "opportunites": ["Écoles publiques","Écoles privées laïques","Écoles confessionnelles"],
+          "salaire_cameroun_fcfa": "60 000 - 150 000",
+          "debouches_cameroun": "Forte demande en zones rurales (pénurie d'enseignants)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ÉNIEG de Yaoundé", "ville": "Yaoundé"},
+              {"nom": "ÉNIEG de Douala", "ville": "Douala"},
+              {"nom": "ÉNIEG de Bafoussam", "ville": "Bafoussam"},
+              {"nom": "ÉNIEG de Garoua", "ville": "Garoua"},
+              {"nom": "ÉNIEG de Bertoua", "ville": "Bertoua"},
+              {"nom": "ÉNIEG de Maroua", "ville": "Maroua"},
+              {"nom": "ÉNIEG de Bamenda", "ville": "Bamenda"},
+              {"nom": "ÉNIEG d'Ebolowa", "ville": "Ebolowa"},
+              {"nom": "GTTC - Government Teacher Training College de Kumba", "ville": "Kumba"},
+              {"nom": "GTTC de Buea", "ville": "Buea"}
+            ],
+            "prives": [
+              {"nom": "Nombreuses ÉNIEG privées agréées MINEDUB dans toutes les régions", "ville": "Multiple"}
+            ]
+          },
+          "etablissements_etranger": []
+        },
+        {
+          "id": "P039",
+          "nom": "Enseignant du Secondaire 1er Cycle (DIPES I)",
+          "description": "Enseignant des classes de la 6ème à la 3ème dans les collèges",
+          "niveau_entree": "BAC (Francophones) / GCE Advanced Level (Anglophones)",
+          "duree_formation": "3 ans à l'ENS (en parallèle avec une Licence dans la discipline)",
+          "diplome": "DIPES I (Diplôme de Professeur de l'Enseignement Secondaire - 1er grade)",
+          "opportunites": ["Collèges publics","Lycées 1er cycle","Établissements privés"],
+          "salaire_cameroun_fcfa": "80 000 - 200 000",
+          "debouches_cameroun": "Forte demande dans tout le Cameroun, notamment en province",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ENS de Yaoundé (École Normale Supérieure) - Université de Yaoundé I", "ville": "Yaoundé"},
+              {"nom": "ENS de Bertoua - Université de Bertoua", "ville": "Bertoua"},
+              {"nom": "ENS de Buea - Université de Buea", "ville": "Buea"},
+              {"nom": "ENS de Bambili - Université de Bamenda", "ville": "Bambili"},
+              {"nom": "ENS de Maroua - Université de Maroua", "ville": "Maroua"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": []
+        },
+        {
+          "id": "P040",
+          "nom": "Enseignant du Secondaire 2ème Cycle (DIPES II)",
+          "description": "Enseignant des classes de la 2nde à la Terminale dans les lycées",
+          "niveau_entree": "Licence dans la discipline à enseigner (Mathématiques, Informatique, Physique, Chimie, Biologie, Lettres, Histoire-Géo, Anglais, etc.)",
+          "duree_formation": "2 ans à l'ENS (DIPES II). Depuis le BAC : 5 ans total (Licence 3 ans + DIPES II 2 ans). Les deux formations se font en parallèle : les 3 premières années permettent d'obtenir à la fois le DIPES I et la Licence, puis 2 ans de plus pour le DIPES II.",
+          "diplome": "DIPES II (Diplôme de Professeur de l'Enseignement Secondaire - 2ème grade)",
+          "opportunites": ["Lycées publics","Lycées privés","Cours particuliers","Prép concours","Centres d'examen"],
+          "salaire_cameroun_fcfa": "100 000 - 250 000",
+          "debouches_cameroun": "Forte demande, surtout dans les disciplines scientifiques et techniques",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ENS de Yaoundé", "ville": "Yaoundé"},
+              {"nom": "ENS de Bertoua", "ville": "Bertoua"},
+              {"nom": "ENS de Buea", "ville": "Buea"},
+              {"nom": "ENS de Bambili", "ville": "Bambili"},
+              {"nom": "ENS de Maroua", "ville": "Maroua"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": []
+        },
+        {
+          "id": "P041",
+          "nom": "Enseignant Technique du Secondaire (DIPET I & II)",
+          "description": "Enseignant des disciplines techniques dans les lycées techniques, professionnels et les SAR/SM",
+          "niveau_entree": "BAC technique ou professionnel (DIPET I) / Licence technique ou professionnelle (DIPET II)",
+          "duree_formation": "3 ans pour DIPET I / 2 ans pour DIPET II",
+          "diplome": "DIPET I ou DIPET II (Diplôme de Professeur de l'Enseignement Technique)",
+          "opportunites": ["Lycées techniques publics","CFP","SAR/SM","Lycées techniques privés"],
+          "salaire_cameroun_fcfa": "100 000 - 250 000",
+          "debouches_cameroun": "Très forte demande (pénurie sévère d'enseignants techniques qualifiés)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ENSET de Douala - Université de Douala", "ville": "Douala"},
+              {"nom": "ENSET de Bambili - Université de Bamenda", "ville": "Bambili"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": []
+        },
+        {
+          "id": "P042",
+          "nom": "Professeur d'Université / Enseignant du Supérieur",
+          "description": "Professeur-chercheur dans les universités et grandes écoles, transmission du savoir au niveau supérieur",
+          "niveau_entree": "Doctorat dans la discipline concernée",
+          "duree_formation": "10 à 14 ans après le BAC (Licence 3 ans + Master 2 ans + Doctorat 3-5 ans + Agrégation CAMES)",
+          "diplome": "Doctorat / PhD + Agrégation du CAMES ou qualification nationale",
+          "opportunites": ["Universités publiques et privées","Grandes écoles","Recherche","Expertise internationale","ONG"],
+          "salaire_cameroun_fcfa": "250 000 - 800 000+",
+          "debouches_cameroun": "Bonne demande liée à l'expansion de l'enseignement supérieur (11 universités publiques + 430+ IPES)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "11 Universités d'État du Cameroun (Yaoundé I, Yaoundé II, Douala, Dschang, Ngaoundéré, Buea, Maroua, Bamenda, Bertoua, Ebolowa, Garoua)", "ville": "Multiple"}
+            ],
+            "prives": [
+              {"nom": "UCAC - Université Catholique d'Afrique Centrale", "ville": "Yaoundé"},
+              {"nom": "+ 430 IPES agréés MINESUP dans tout le pays", "ville": "Multiple"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "Universités françaises (co-tutelle doctorale fréquente avec les universités camerounaises)", "pays": "France", "continent": "Europe"},
+            {"nom": "Université de Liège (co-tutelles)", "pays": "Belgique", "continent": "Europe"},
+            {"nom": "Universités canadiennes francophones", "pays": "Canada", "continent": "Amérique du Nord"}
+          ]
+        },
+        {
+          "id": "P043",
+          "nom": "Conseiller d'Orientation Scolaire et Professionnelle",
+          "description": "Accompagnement des élèves et étudiants dans leurs choix de parcours scolaire et professionnel",
+          "niveau_entree": "Licence en Psychologie / Sciences de l'Éducation / Sciences Humaines",
+          "duree_formation": "5 ans (Licence + Master en Orientation / Psychologie scolaire)",
+          "diplome": "Master en Psychologie Scolaire / Sciences de l'Éducation et Orientation",
+          "opportunites": ["Établissements scolaires","Centres d'orientation","Ministère de l'Éducation","ONG éducation","Plateformes d'orientation (ex: ParcoursAvenir)"],
+          "salaire_cameroun_fcfa": "80 000 - 200 000",
+          "debouches_cameroun": "Manque criant de conseillers d'orientation au Cameroun (moins de 1 pour 10 000 élèves)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Département de Psychologie - Université de Yaoundé I", "ville": "Yaoundé"},
+              {"nom": "ENS Yaoundé - Sciences de l'Éducation", "ville": "Yaoundé"},
+              {"nom": "Université de Buea - Psychology / Education", "ville": "Buea"}
+            ],
+            "prives": [
+              {"nom": "UCAC - Département de Psychologie", "ville": "Yaoundé"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "Université de Bordeaux - Sciences de l'Éducation et Orientation", "pays": "France", "continent": "Europe"},
+            {"nom": "Université de Paris V René Descartes - Psychologie", "pays": "France", "continent": "Europe"},
+            {"nom": "Université de Montréal - Psychopédagogie", "pays": "Canada", "continent": "Amérique du Nord"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D05",
+      "nom": "Droit, Justice & Sciences Politiques",
+      "rang": 5,
+      "description": "Exercice du droit, de la justice, des relations internationales et de l'administration publique",
+      "professions": [
+        {
+          "id": "P044",
+          "nom": "Avocat / Juriste d'Entreprise",
+          "description": "Conseil juridique et représentation en justice des particuliers, entreprises et organisations",
+          "niveau_entree": "BAC / GCE A/L (toute série - littéraire valorisé)",
+          "duree_formation": "7 ans (Licence 3 ans + Master 2 ans + École du Barreau 2 ans)",
+          "diplome": "Licence en Droit + Master en Droit + CAPJA (Certificat d'Aptitude à la Profession Juridique et d'Avocat)",
+          "opportunites": ["Barreau du Cameroun","Cabinets d'avocats","Entreprises (juriste d'entreprise)","ONG droits humains","Organisations internationales"],
+          "salaire_cameroun_fcfa": "150 000 - 2 000 000+",
+          "debouches_cameroun": "Bonne demande croissante avec le développement économique",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "FSJP - Faculté des Sciences Juridiques et Politiques - Université de Yaoundé II (Soa)", "ville": "Yaoundé (Soa)"},
+              {"nom": "Faculté de Droit - Université de Douala", "ville": "Douala"},
+              {"nom": "Faculté de Droit - Université de Dschang", "ville": "Dschang"},
+              {"nom": "FSJP - Université de Ngaoundéré", "ville": "Ngaoundéré"},
+              {"nom": "Faculté de Droit - Université de Maroua", "ville": "Maroua"},
+              {"nom": "Faculté de Droit - Université de Buea", "ville": "Buea"}
+            ],
+            "prives": [
+              {"nom": "UCAC - Faculté de Droit et Sciences Politiques", "ville": "Yaoundé"},
+              {"nom": "Plusieurs instituts privés de droit agréés MINESUP", "ville": "Multiple"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "Université Paris II - Panthéon-Assas (spécialisée Droit)", "pays": "France", "continent": "Europe"},
+            {"nom": "Université de Montréal - Faculté de Droit", "pays": "Canada", "continent": "Amérique du Nord"},
+            {"nom": "Université de Liège - Droit", "pays": "Belgique", "continent": "Europe"},
+            {"nom": "Université Cheikh Anta Diop - FSJP", "pays": "Sénégal", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P045",
+          "nom": "Magistrat / Juge",
+          "description": "Officier de justice appliquant la loi dans les tribunaux camerounais (civil, pénal, administratif)",
+          "niveau_entree": "Licence en Droit + concours ENAM",
+          "duree_formation": "5 ans (Licence 3 ans + ENAM section Magistrature 2 ans)",
+          "diplome": "Diplôme de l'ENAM - section Magistrature",
+          "opportunites": ["Tribunaux de Première Instance","Cours d'Appel","Cour Suprême","Parquet du Procureur","Tribunal Administratif"],
+          "salaire_cameroun_fcfa": "200 000 - 700 000",
+          "debouches_cameroun": "Formation fermée par concours ENAM (concours national)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ENAM - École Nationale d'Administration et de Magistrature - Yaoundé", "ville": "Yaoundé"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "ENM - École Nationale de la Magistrature de Bordeaux", "pays": "France", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P046",
+          "nom": "Notaire",
+          "description": "Officier public authentifiant les actes juridiques (contrats, successions, ventes immobilières, mariages)",
+          "niveau_entree": "Master en Droit",
+          "duree_formation": "7 à 9 ans",
+          "diplome": "Master en Droit Notarial + Stage professionnel + Agrément",
+          "opportunites": ["Études notariales propres","Chambres des notaires","Immobilier","Succession","Sociétés"],
+          "salaire_cameroun_fcfa": "500 000 - 3 000 000+",
+          "debouches_cameroun": "Très peu de notaires au Cameroun, marché extrêmement porteur",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "FSJP - Université de Yaoundé II - Master Droit Privé", "ville": "Yaoundé (Soa)"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "Institut des Métiers du Notariat - Paris", "pays": "France", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P047",
+          "nom": "Huissier de Justice",
+          "description": "Officier ministériel chargé de l'exécution des décisions de justice et de la signification des actes",
+          "niveau_entree": "Licence en Droit",
+          "duree_formation": "5 ans (Licence + Formation professionnelle d'huissier)",
+          "diplome": "Diplôme d'Huissier de Justice",
+          "opportunites": ["Études d'huissiers","Recouvrement de créances","Exécution des jugements"],
+          "salaire_cameroun_fcfa": "200 000 - 1 000 000",
+          "debouches_cameroun": "Demande en croissance (développement économique)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "FSJP - Université de Yaoundé II", "ville": "Yaoundé (Soa)"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "École Nationale de Procédure - Paris", "pays": "France", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P048",
+          "nom": "Diplomate / Chargé d'Affaires",
+          "description": "Représentation officielle de l'État camerounais à l'étranger et gestion des relations internationales bilatérales et multilatérales",
+          "niveau_entree": "BAC / GCE A/L + concours IRIC",
+          "duree_formation": "5 ans (3 ans Licence IRIC + 2 ans Master IRIC)",
+          "diplome": "Diplôme de l'IRIC (Institut des Relations Internationales du Cameroun)",
+          "opportunites": ["Ambassades","Consulats","Organisations internationales (ONU, UA, CEMAC)","ONG internationales","Diplomatie multilatérale"],
+          "salaire_cameroun_fcfa": "400 000 - 1 500 000",
+          "debouches_cameroun": "Postes très limités, concours très sélectif",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "IRIC - Institut des Relations Internationales du Cameroun - Université de Yaoundé II", "ville": "Yaoundé"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "Sciences Po Paris - International Affairs", "pays": "France", "continent": "Europe"},
+            {"nom": "London School of Economics - International Relations", "pays": "Royaume-Uni", "continent": "Europe"},
+            {"nom": "Columbia University SIPA - International Policy", "pays": "USA", "continent": "Amérique du Nord"}
+          ]
+        },
+        {
+          "id": "P049",
+          "nom": "Administrateur Civil / Préfet / Sous-Préfet",
+          "description": "Haut fonctionnaire de l'administration territoriale décentralisée camerounaise",
+          "niveau_entree": "BAC / GCE A/L + concours ENAM",
+          "duree_formation": "5 ans (Licence 3 ans + ENAM section Administration Civile 2 ans)",
+          "diplome": "Diplôme de l'ENAM - section Administration Civile",
+          "opportunites": ["Préfectures","Sous-préfectures","Gouvernorats","Ministères","Collectivités locales"],
+          "salaire_cameroun_fcfa": "200 000 - 700 000",
+          "debouches_cameroun": "Formation exclusive par concours ENAM (accès à la fonction publique)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ENAM - École Nationale d'Administration et de Magistrature - Yaoundé", "ville": "Yaoundé"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "ENA France / INSP (Institut National du Service Public)", "pays": "France", "continent": "Europe"},
+            {"nom": "ENAM Sénégal", "pays": "Sénégal", "continent": "Afrique"}
+          ]
+        }
+      ]
+    }
+  ]
+}

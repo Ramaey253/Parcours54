@@ -1,0 +1,22 @@
+# ================================================================
+# ParcoursAvenir — .htaccess (racine du projet)
+# ================================================================
+# Redirige automatiquement vers public/ si on accède à la racine.
+# Empêche aussi d'afficher les dossiers config/ et src/ directement.
+# ================================================================
+
+# Rediriger la racine vers public/
+RedirectMatch 301 ^/$ /public/
+
+# Bloquer l'accès direct aux dossiers sensibles (config, database),
+# et à src/ EN GÉNÉRAL — mais src/Action/ est exclu du blocage :
+# ce sont des scripts appelés directement par les formulaires/AJAX
+# du front (inscription école, inscription élève, mot de passe
+# oublié, liste des classes). auth.php / ia.php / layout.php restent
+# bloqués car ils ne sont jamais appelés directement, seulement
+# inclus (require) par les pages de public/.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(config|database)/ - [F,L]
+    RewriteRule ^src/(?!Action/) - [F,L]
+</IfModule>

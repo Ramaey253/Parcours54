@@ -1,0 +1,248 @@
+/* --- RÉINITIALISATION DE BASE --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #1f293a;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; /* Supprime tout défilement */
+}
+
+.split-container {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* --- CÔTÉ GAUCHE : IDENTITÉ PARCOURSAVENIR (SOMBRE & CYAN) --- */
+.left-side {
+    flex: 1;
+    background: linear-gradient(135deg, #1f293a 0%, #111823 100%);
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    border-right: 1px solid rgba(0, 238, 255, 0.1);
+}
+
+.wave-top {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 150px;
+    background: radial-gradient(circle at top left, rgba(0, 238, 255, 0.15) 0%, transparent 60%);
+}
+
+.wave-bottom {
+    position: absolute;
+    bottom: -50px;
+    right: -50px;
+    width: 300px;
+    height: 300px;
+    background: rgba(0, 238, 255, 0.03);
+    border-radius: 43% 57% 70% 30% / 45% 45% 55% 55%;
+}
+
+/* Maquette d'ordinateur futuriste cyan */
+.illustration-mockup {
+    position: relative;
+    width: 280px;
+    height: 320px;
+    transform: rotateX(10deg) rotateY(-20deg);
+    perspective: 1000px;
+}
+
+.screen-bg {
+    background: #161f2c;
+    width: 100%;
+    height: 85%;
+    border-radius: 15px;
+    box-shadow: -15px 20px 40px rgba(0,0,0,0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(0, 238, 255, 0.2);
+    border-bottom: 8px solid #0ef;
+}
+
+.screen-icon {
+    font-size: 5rem;
+    color: #0ef;
+    margin-bottom: 15px;
+    filter: drop-shadow(0 0 15px rgba(0, 238, 255, 0.4));
+}
+
+.screen-dots {
+    background: #20242f;
+    color: #0ef;
+    padding: 5px 25px;
+    border-radius: 5px;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+/* --- CÔTÉ DROIT : FORMULAIRE SOMBRE ACCENTS CYAN --- */
+.right-side {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #1f293a;
+    padding: 20px;
+    height: 100vh;
+}
+
+.form-wrapper {
+    width: 100%;
+    max-width: 420px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Cercle utilisateur Cyan */
+.avatar-circle {
+    width: 80px;
+    height: 80px;
+    background: rgba(0, 238, 255, 0.05);
+    border: 2px solid #0ef;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+    box-shadow: 0 0 15px rgba(0, 238, 255, 0.2);
+}
+
+.avatar-circle i {
+    font-size: 2rem;
+    color: #0ef;
+}
+
+.form-title {
+    font-size: 1.5rem;
+    color: #0ef;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+form {
+    width: 100%;
+}
+
+/* Conteneur des inputs */
+.input-container {
+    position: relative;
+    width: 100%;
+    margin-bottom: 14px;
+}
+
+.input-container input {
+    width: 100%;
+    padding: 12px 45px 12px 20px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    border-radius: 25px;
+    font-size: 0.9rem;
+    color: #fff;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.input-container input::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+/* Focus harmonisé au Cyan */
+.input-container input:focus,
+.input-container select:focus {
+    background-color: rgba(31, 41, 58, 0.9);
+    border-color: #0ef;
+    box-shadow: 0 0 10px rgba(0, 238, 255, 0.2);
+}
+
+.input-icon {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgba(0, 238, 255, 0.6);
+    font-size: 1rem;
+    pointer-events: none;
+}
+
+/* Bouton signature Cyan Fluo */
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: #0ef;
+    color: #1f293a;
+    border: none;
+    border-radius: 25px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 15px rgba(0, 238, 255, 0.3);
+    margin-top: 5px;
+}
+
+.submit-btn:hover {
+    box-shadow: 0 0 25px #0ef;
+    transform: scale(1.01);
+}
+
+/* Alerte Erreur adaptative */
+.error-text {
+    color: #ff9e9e;
+    background: rgba(255, 74, 74, 0.15);
+    border: 1px solid #ff4a4a;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    margin-bottom: 15px;
+    width: 100%;
+    text-align: center;
+}
+
+.form-footer {
+    margin-top: 20px;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.6);
+    text-align: center;
+}
+
+.form-footer a {
+    color: #0ef;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.form-footer a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Mobile */
+@media (max-width: 768px) {
+    .left-side {
+        display: none;
+    }
+    body {
+        overflow-y: auto; /* Permet le défilement uniquement sur les petits téléphones */
+    }
+}

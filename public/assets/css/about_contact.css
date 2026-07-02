@@ -1,0 +1,248 @@
+/* Esthétique spécifique aux pages À Propos et Contact */
+
+.page_content {
+  padding-top: 120px; /* Compensation pour le header fixe */
+  min-height: 100vh;
+  background-color: var(--primary-bg);
+  color: var(--text-main);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.accent {
+  color: var(--accent-color);
+  text-shadow: 0 0 10px rgba(0, 238, 255, 0.3);
+}
+
+/* ABOUT PAGE */
+.hero_about {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.hero_about h1 {
+  font-size: 60px;
+  margin-bottom: 20px;
+}
+
+.hero_about p {
+  font-size: 22px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.about_details {
+  padding: 100px 0;
+}
+
+.grid_about {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.about_card {
+  background: rgba(44, 71, 102, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 40px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.about_card:hover {
+  transform: translateY(-10px);
+  border-color: var(--accent-color);
+  box-shadow: 0 10px 30px rgba(0, 238, 255, 0.1);
+}
+
+.card_icon {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.about_card h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.about_card p {
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.team_section {
+  padding: 100px 0;
+  text-align: center;
+}
+
+.team_section h2 {
+  font-size: 44px;
+  margin-bottom: 60px;
+}
+
+.team_grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+}
+
+.team_member {
+  background: rgba(44, 71, 102, 0.1);
+  padding: 30px;
+  border-radius: 20px;
+}
+
+.member_img_placeholder {
+  width: 130px;
+  height: 130px;
+  background: var(--secondary-bg);
+  border-radius: 50%;
+  margin: 0 auto 20px;
+  border: 2px solid var(--accent-color);
+}
+
+.team_member h4 {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.team_member p {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+/* CONTACT PAGE */
+.main_container {
+  padding-top: 40px;
+}
+
+.contact_grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.contact_info h2 {
+  font-size: 50px;
+  margin-bottom: 25px;
+}
+
+.contact_info p {
+  font-size: 18px;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.contact_form_container {
+  background: rgba(44, 71, 102, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 50px;
+  border-radius: 24px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.contact_form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.input_group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.input_group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.input_group input, 
+.input_group textarea {
+  background: rgba(31, 41, 58, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 12px 18px;
+  border-radius: 10px;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.input_group textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.input_group input:focus, \n.input_group textarea:focus {
+  outline: none;
+  border-color: var(--accent-color);
+  box-shadow: 0 0 10px rgba(0, 238, 255, 0.3);
+}
+
+.btn_send {
+  background: var(--accent-color);
+  color: var(--primary-bg);
+  padding: 15px 30px;
+  border-radius: 10px;
+  border: none;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.btn_send:hover {
+  background: #00cccc;
+  box-shadow: 0 0 20px rgba(0, 238, 255, 0.5);
+  transform: translateY(-2px);
+}
+
+/* ANIMATION LOGIC POUR REVEAL */
+.reveal, .reveal_delay {
+  position: relative;
+  transform: translateY(40px);
+  opacity: 0;
+  transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.reveal_delay {
+  transition-delay: 0.2s;
+}
+
+.reveal.active, .reveal_delay.active {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* RESPONSIVE DESIGN ABOUT/CONTACT */
+@media (max-width: 992px) {
+  .contact_grid {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+  
+  .hero_about h1 {
+    font-size: 46px;
+  }
+}
+
+@media (max-width: 576px) {
+  .contact_form_container {
+    padding: 30px 20px;
+  }
+  
+  .container {
+    padding: 0 20px;
+  }
+}

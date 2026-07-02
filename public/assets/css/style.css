@@ -1,0 +1,548 @@
+/* ================================================================
+   ParcoursAvenir — style.css
+   Thème unifié, repris de l'identité visuelle du front-end
+   "parcouravenir" (Alex) : fond bleu marine profond, accent cyan
+   néon, police Poppins, formes arrondies / pilules.
+   Ce fichier retheme l'accueil, la connexion, les dashboards, le
+   quiz, les résultats et la feuille de route pour qu'ils aient
+   exactement le même univers visuel que about.php / contact.php /
+   connexion_eleve.php / inscription_ecole.php (déjà dans le projet,
+   non modifiés). Toutes les classes existantes sont conservées à
+   l'identique : seul le style change, aucun fichier PHP à toucher.
+   ================================================================ */
+
+/* ----------------------------------------------------------
+   1. VARIABLES (changer une couleur ici l'applique partout)
+   ---------------------------------------------------------- */
+:root {
+  /* Fond marine profond, repris du dégradé de connexion_eleve */
+  --bg-deep:      #050b1a;
+  --bg-mid:       #0a1931;
+  --bg-page:      #0f172a;
+
+  /* Surfaces (cartes, nav, tableaux) — bleu marine légèrement
+     plus clair que le fond pour créer de la profondeur */
+  --surface:      #131f38;
+  --surface-2:    #1b2a4a;
+  --surface-3:    #22335a;
+
+  /* Accent principal : cyan néon (identité forte d'Alex) */
+  --accent:       #00d9ff;
+  --accent-dark:  #00a8cc;
+  --accent-grad:  linear-gradient(135deg,#4facfe 0%,#00d9ff 55%,#00a8cc 100%);
+  --accent-glow:  0 0 24px rgba(0,217,255,.35);
+
+  /* Accent secondaire : doré/ambré, gardé pour la hiérarchie
+     visuelle déjà présente dans le code (cartes "gold", score,
+     progression du quiz) — un peu de chaleur sur le fond marine */
+  --or:           #ffb020;
+  --or-grad:      linear-gradient(135deg,#ffd37a,#ffa733);
+
+  --vert:         #22c55e;
+  --rouge:        #f87171;
+
+  --texte:        #f5f8ff;
+  --texte-doux:   rgba(245,248,255,.62);
+  --bordure:      rgba(255,255,255,.12);
+  --blanc:        #ffffff;
+
+  --radius:       18px;
+  --radius-sm:    12px;
+  --radius-pill:  999px;
+
+  --shadow:       0 10px 30px rgba(0,0,0,.35);
+  --shadow-lg:    0 24px 60px rgba(0,0,0,.5);
+}
+
+/* ----------------------------------------------------------
+   2. BASE
+   ---------------------------------------------------------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  background: linear-gradient(180deg, var(--bg-deep) 0%, var(--bg-mid) 45%, var(--bg-page) 100%) fixed;
+  color: var(--texte);
+  font-family: 'Poppins', -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+h1,h2,h3,h4,h5 { font-weight: 800; color: var(--texte); }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--blanc); }
+
+/* ----------------------------------------------------------
+   3. NAVIGATION
+   ---------------------------------------------------------- */
+.navbar-pa {
+  background: rgba(10,25,49,.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--bordure);
+  padding: .6rem 0;
+  box-shadow: 0 2px 20px rgba(0,0,0,.25);
+}
+.navbar-pa .navbar-brand {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--texte);
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+.navbar-pa .nav-link {
+  color: var(--texte-doux);
+  font-weight: 600;
+  padding: .45rem .8rem;
+  border-radius: var(--radius-sm);
+  transition: background .15s, color .15s;
+}
+.navbar-pa .nav-link:hover,
+.navbar-pa .nav-link.active { background: var(--surface-2); color: var(--accent); }
+.text-or { color: var(--or); }
+.text-violet { color: var(--accent); }
+.navbar-toggler { color: var(--texte); }
+.navbar-toggler .bi { color: var(--texte); }
+.dropdown-menu {
+  background: var(--surface);
+  border: 1px solid var(--bordure);
+  color: var(--texte);
+}
+.dropdown-item { color: var(--texte-doux); }
+.dropdown-item:hover, .dropdown-item:focus { background: var(--surface-2); color: var(--accent); }
+.dropdown-item-text.text-muted, .dropdown-divider { border-color: var(--bordure); opacity:.6; }
+
+/* Mini symbole du logo dans la navbar */
+.pa-logo-mark {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:28px;
+  height:28px;
+  border-radius:8px;
+  background:var(--accent-grad);
+  position:relative;
+  flex-shrink:0;
+}
+.pa-logo-mark::after {
+  content:"";
+  position:absolute;
+  width:8px;
+  height:8px;
+  border-radius:50%;
+  background:var(--or-grad);
+  top:6px;
+  right:5px;
+}
+
+/* Avatar initiales */
+.avatar {
+  display:inline-flex; align-items:center; justify-content:center;
+  width:34px; height:34px; border-radius:50%;
+  background:var(--surface-2); color:var(--accent);
+  font-weight:800; font-size:.8rem; flex-shrink:0;
+  border:1px solid var(--bordure);
+}
+
+/* ----------------------------------------------------------
+   4. BOUTONS
+   ---------------------------------------------------------- */
+.btn-violet {
+  background:var(--accent-grad); border:none; color:#03202b;
+  font-weight:700; border-radius:var(--radius-pill); padding:.55rem 1.3rem;
+  transition: filter .15s, box-shadow .15s;
+}
+.btn-violet:hover { filter:brightness(1.08); color:#03202b; box-shadow:var(--accent-glow); }
+
+.btn-or {
+  background:var(--or-grad); border:none; color:#3a2200;
+  font-weight:700; border-radius:var(--radius-pill); padding:.55rem 1.2rem;
+}
+.btn-or:hover { filter:brightness(1.05); color:#3a2200; }
+
+.btn-outline-violet {
+  border:2px solid var(--accent); background:transparent;
+  color:var(--accent); font-weight:700; border-radius:var(--radius-pill);
+  padding:.5rem 1.2rem;
+}
+.btn-outline-violet:hover { background:rgba(0,217,255,.1); color:var(--accent); }
+
+/* Boutons Bootstrap génériques qui traînent dans les dashboards */
+.btn-secondary { background:var(--surface-2); border:1px solid var(--bordure); color:var(--texte); }
+.btn-secondary:hover { background:var(--surface-3); color:var(--texte); }
+.btn-outline-secondary { border-color:var(--bordure); color:var(--texte-doux); }
+.btn-outline-secondary:hover { background:var(--surface-2); color:var(--texte); }
+
+/* ----------------------------------------------------------
+   5. CARTES
+   ---------------------------------------------------------- */
+.card-pa {
+  background:var(--surface);
+  border:1px solid var(--bordure);
+  border-left:5px solid var(--accent);
+  border-radius:var(--radius);
+  padding:1.5rem;
+  color:var(--texte);
+  transition:transform .15s, box-shadow .15s;
+}
+.card-pa:hover { transform:translateY(-3px); box-shadow:var(--shadow); }
+.card-pa.gold  { border-left-color:var(--or); }
+.card-pa.plain { border-left-width:1px; }
+
+/* Carte stat (chiffre + libellé) */
+.card-stat {
+  background:var(--surface); border:1px solid var(--bordure);
+  border-radius:var(--radius); padding:1.25rem; text-align:center;
+}
+.card-stat .number { font-size:2.4rem; font-weight:800; color:var(--accent); line-height:1; }
+.card-stat .label  { color:var(--texte-doux); font-size:.875rem; margin-top:.25rem; }
+
+/* Cartes Bootstrap "nues" (.card) utilisées dans certains dashboards */
+.card {
+  background:var(--surface);
+  border:1px solid var(--bordure);
+  color:var(--texte);
+  border-radius:var(--radius);
+}
+.card-header, .card-footer { background:var(--surface-2); border-color:var(--bordure); }
+
+/* ----------------------------------------------------------
+   6. HERO (page d'accueil)
+   ---------------------------------------------------------- */
+.hero {
+  background: radial-gradient(circle at 80% -10%, rgba(0,217,255,.18), transparent 55%),
+              linear-gradient(135deg, var(--bg-mid) 0%, var(--bg-deep) 100%);
+  color:var(--blanc);
+  padding:5rem 0 4rem;
+  position:relative;
+  overflow:hidden;
+}
+.hero::before {
+  content:"";
+  position:absolute; top:-60px; right:-80px;
+  width:400px; height:400px;
+  border-radius:50%;
+  background:rgba(0,217,255,.08);
+  filter: blur(10px);
+  pointer-events:none;
+}
+.hero h1 { color:var(--blanc); }
+.hero .lead { opacity:.85; }
+.hero .badge-tag {
+  background:rgba(0,217,255,.14);
+  border:1px solid rgba(0,217,255,.3);
+  color:var(--accent);
+  border-radius:999px;
+  padding:.3rem .9rem;
+  font-size:.8rem;
+  font-weight:700;
+  letter-spacing:.04em;
+  text-transform:uppercase;
+  display:inline-block;
+  margin-bottom:1rem;
+}
+
+/* ----------------------------------------------------------
+   7. PAGE DE CONNEXION
+   ---------------------------------------------------------- */
+.login-wrap {
+  min-height:calc(100vh - 140px);
+  display:flex; align-items:center;
+}
+.login-card {
+  background:var(--surface);
+  border:1px solid var(--bordure);
+  border-radius:24px;
+  padding:2.5rem;
+  box-shadow:var(--shadow-lg);
+  max-width:440px;
+  width:100%;
+  margin:0 auto;
+}
+.login-card label { color:var(--texte-doux); font-weight:600; }
+.login-card .form-control {
+  background:var(--blanc);
+  color:#15305b;
+  border-radius:var(--radius-pill);
+  border:1.5px solid transparent;
+  padding:.75rem 1.25rem;
+}
+.login-card .form-control::placeholder { color:#94a3b8; }
+.login-card .form-control:focus {
+  border-color:var(--accent);
+  box-shadow:0 0 0 3px rgba(0,217,255,.25);
+}
+
+/* ----------------------------------------------------------
+   8. QUIZ
+   ---------------------------------------------------------- */
+.quiz-progress .progress { height:10px; border-radius:999px; background:var(--surface-2); }
+.quiz-progress .progress-bar { background:var(--or-grad); }
+
+.quiz-fieldset {
+  background:var(--surface);
+  border:1px solid var(--bordure);
+  border-radius:var(--radius);
+  padding:1.75rem;
+  margin-bottom:1.25rem;
+  color:var(--texte);
+}
+.quiz-fieldset legend {
+  font-size:1rem; font-weight:700;
+  padding:0 .5rem; float:none; width:auto;
+  color:var(--texte);
+}
+
+.choice-card {
+  display:block;
+  border:2px solid var(--bordure);
+  border-radius:var(--radius-sm);
+  padding:.8rem 1rem;
+  margin-bottom:.5rem;
+  cursor:pointer;
+  color:var(--texte-doux);
+  transition:border-color .15s, background .15s, color .15s;
+  user-select:none;
+}
+.choice-card:hover { border-color:var(--accent); color:var(--texte); }
+.choice-card.selected,
+.choice-card:has(input:checked) {
+  border-color:var(--accent);
+  background:rgba(0,217,255,.1);
+  color:var(--texte);
+}
+/* fallback class pour vieux navigateurs (géré en JS) */
+.choice-card.checked { border-color:var(--accent); background:rgba(0,217,255,.1); color:var(--texte); }
+
+/* ----------------------------------------------------------
+   9. RÉSULTATS — anneau de score CSS
+   ---------------------------------------------------------- */
+.score-ring {
+  width:120px; height:120px; border-radius:50%;
+  background:conic-gradient(var(--accent) calc(var(--pct) * 1%), var(--surface-2) 0);
+  display:flex; align-items:center; justify-content:center;
+  margin:0 auto;
+}
+.score-ring .inner {
+  width:92px; height:92px; border-radius:50%;
+  background:var(--surface);
+  display:flex; flex-direction:column;
+  align-items:center; justify-content:center;
+  font-weight:800; color:var(--accent); font-size:1.4rem;
+  line-height:1;
+}
+.score-ring .inner small {
+  font-size:.6rem; font-weight:600; color:var(--texte-doux);
+}
+
+/* Badge confiance */
+.badge-confiance { border-radius:999px; padding:.3rem .8rem; font-size:.75rem; font-weight:700; }
+.badge-eleve  { background:rgba(34,197,94,.15); color:#4ade80; }
+.badge-moyen  { background:rgba(255,176,32,.15); color:#fbbf24; }
+.badge-faible { background:rgba(248,113,113,.15); color:#f87171; }
+
+/* Q&A cards */
+.q-num {
+  width:36px; height:36px; border-radius:50%;
+  background:var(--accent-grad); color:#03202b;
+  font-weight:800; font-size:.85rem;
+  display:inline-flex; align-items:center; justify-content:center;
+  flex-shrink:0;
+}
+
+/* ----------------------------------------------------------
+   10. FEUILLE DE ROUTE — chemin vertical (signature du site)
+   ---------------------------------------------------------- */
+.roadmap { padding-left:2.5rem; position:relative; }
+.roadmap::before {
+  content:""; position:absolute;
+  left:10px; top:4px; bottom:4px;
+  width:3px; background:var(--bordure);
+  border-radius:2px;
+}
+
+.roadmap-step { position:relative; margin-bottom:1.75rem; }
+.roadmap-step::before {
+  content:""; position:absolute;
+  left:-2.5rem; top:3px;
+  width:22px; height:22px; border-radius:50%;
+  background:var(--surface); border:3px solid var(--accent);
+  transition:background .2s;
+}
+.roadmap-step.done::before { background:var(--vert); border-color:var(--vert); }
+
+.horizon-badge {
+  display:inline-block;
+  background:rgba(0,217,255,.14); color:var(--accent);
+  border-radius:999px; padding:.25rem .75rem;
+  font-size:.75rem; font-weight:700;
+  text-transform:uppercase; letter-spacing:.04em;
+  margin-bottom:.75rem;
+}
+
+/* ----------------------------------------------------------
+   11. TABLEAUX (conseiller, admin)
+   ---------------------------------------------------------- */
+.table-pa {
+  background:var(--surface);
+  border-radius:var(--radius);
+  overflow:hidden;
+  border:1px solid var(--bordure);
+}
+.table-pa, .table-pa td, .table-pa th { color:var(--texte); border-color:var(--bordure); }
+.table-pa thead { background:var(--surface-2); }
+.table-pa thead th { color:var(--accent); font-weight:700; border-bottom:none; }
+.table-pa tbody tr:hover { background:rgba(255,255,255,.04); }
+.table-pa tbody tr { border-color: var(--bordure); }
+
+/* Tableaux Bootstrap "nus" (.table) */
+.table { color:var(--texte); border-color:var(--bordure); }
+.table > :not(caption) > * > * { background-color:transparent; color:var(--texte); border-bottom-color:var(--bordure); }
+.table-hover > tbody > tr:hover > * { background-color:rgba(255,255,255,.05); color:var(--texte); }
+
+.badge-filiere {
+  background:rgba(0,217,255,.14); color:var(--accent);
+  border-radius:999px; padding:.3rem .75rem;
+  font-size:.8rem; font-weight:600;
+}
+
+/* Badges Bootstrap génériques */
+.badge.bg-secondary { background-color:var(--surface-2) !important; color:var(--texte-doux) !important; }
+.badge.bg-success   { background-color:rgba(34,197,94,.18) !important; color:#4ade80 !important; }
+
+/* ----------------------------------------------------------
+   12. BARRE LATÉRALE (optionnel pour les grands dashboards)
+   ---------------------------------------------------------- */
+.sidebar {
+  background:var(--surface);
+  border-right:1px solid var(--bordure);
+  min-height:calc(100vh - 60px);
+  padding:1.5rem 1rem;
+}
+
+/* ----------------------------------------------------------
+   13. PIED DE PAGE
+   ---------------------------------------------------------- */
+.footer-pa {
+  background:var(--bg-deep);
+  border-top:1px solid var(--bordure);
+}
+.footer-pa, .footer-pa .text-muted { color:var(--texte-doux) !important; }
+
+/* ----------------------------------------------------------
+   13.5 FORMULAIRES — CHAMPS MOT DE PASSE
+   ---------------------------------------------------------- */
+.input-group-password {
+  position: relative;
+}
+.input-group-password .form-control {
+  padding-right: 2.75rem;
+}
+.btn-password-toggle {
+  position: absolute;
+  right: 1px;
+  top: 1px;
+  bottom: 1px;
+  z-index: 10;
+  background: var(--blanc);
+  border: none;
+  color: #64748b;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  border-radius: 0 var(--radius-pill) var(--radius-pill) 0;
+  padding: 0;
+  transition: color .15s;
+}
+.btn-password-toggle:hover {
+  color: var(--accent-dark);
+}
+.input-group-password .form-control:focus ~ .btn-password-toggle {
+  color: var(--accent-dark);
+}
+
+/* ----------------------------------------------------------
+   13.6 COMPOSANTS BOOTSTRAP GÉNÉRIQUES (form-select, modal,
+   alert, nav-pills, utilitaires bg-*/text-*) — pour que TOUT
+   le site respecte le même thème sombre, même les pages qui
+   utilisent des classes Bootstrap brutes sans classe -pa.
+   ---------------------------------------------------------- */
+.form-select, .form-control {
+  background-color: var(--surface-2);
+  color: var(--texte);
+  border: 1.5px solid var(--bordure);
+}
+.form-select:focus, .form-control:focus {
+  background-color: var(--surface-2);
+  color: var(--texte);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(0,217,255,.2);
+}
+.form-select option { color:#0f172a; }
+.form-label { color: var(--texte-doux); font-weight:600; }
+
+.modal-content { background:var(--surface); color:var(--texte); border:1px solid var(--bordure); }
+.modal-header, .modal-footer { border-color: var(--bordure); }
+.btn-close { filter: invert(1) grayscale(100%) brightness(1.6); }
+
+.alert-danger  { background:rgba(248,113,113,.14); border-color:rgba(248,113,113,.35); color:#fecaca; }
+.alert-success { background:rgba(34,197,94,.14); border-color:rgba(34,197,94,.35); color:#bbf7d0; }
+.alert-warning { background:rgba(255,176,32,.14); border-color:rgba(255,176,32,.35); color:#fde68a; }
+.alert-info    { background:rgba(0,217,255,.12); border-color:rgba(0,217,255,.3); color:#a5f3fc; }
+
+.nav-pills .nav-link { color: var(--texte-doux); border-radius: var(--radius-pill); }
+.nav-pills .nav-link.active { background: var(--accent-grad); color:#03202b; }
+.nav-tabs { border-color: var(--bordure); }
+.nav-tabs .nav-link { color: var(--texte-doux); border:none; }
+.nav-tabs .nav-link.active { background:var(--surface-2); color:var(--accent); border-color:transparent; }
+
+.bg-light  { background-color: var(--surface) !important; }
+.bg-white  { background-color: var(--surface) !important; }
+.text-dark { color: var(--texte) !important; }
+.text-muted { color: var(--texte-doux) !important; }
+.text-white { color: var(--texte) !important; }
+hr { border-color: var(--bordure); opacity:.5; }
+
+/* ----------------------------------------------------------
+   14. RESPONSIVE
+   ---------------------------------------------------------- */
+@media (max-width: 991.98px) {
+  .hero { padding:3.5rem 0 2.5rem; }
+  .hero h1 { font-size:2rem; }
+}
+
+@media (max-width: 767.98px) {
+  h1, .h1 { font-size:1.6rem; }
+  h2, .h2 { font-size:1.35rem; }
+
+  .card-pa { padding:1.1rem; }
+  .login-card { padding:1.75rem 1.25rem; border-radius:16px; }
+
+  .score-ring { width:96px; height:96px; }
+  .score-ring .inner { width:74px; height:74px; font-size:1.1rem; }
+
+  .roadmap { padding-left:2rem; }
+  .roadmap-step::before { left:-2rem; width:18px; height:18px; }
+  .roadmap::before { left:8px; }
+
+  .table-pa { overflow-x:auto; }
+  .table-pa table { min-width:480px; }
+
+  .btn-violet.btn-lg,
+  .btn-or.btn-lg,
+  .btn-outline-violet.btn-lg { width:100%; }
+
+  .quiz-fieldset { padding:1.1rem; }
+}
+
+@media (max-width: 380px) {
+  .login-card { padding:1.25rem 1rem; }
+  .navbar-brand { font-size:1.1rem; }
+}
+
+@media (hover: none) {
+  .choice-card { padding:1rem; }
+  .nav-link { padding:.65rem .8rem; }
+}

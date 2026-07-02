@@ -1,0 +1,54 @@
+{
+  "_note": "Base indicative d'établissements secondaires camerounais (collèges/lycées), pour la fonctionnalité d'orientation des élèves de 3e. Les noms et villes correspondent à des établissements réels connus, mais la liste précise des séries proposées par chaque établissement peut varier selon les années et doit être vérifiée/complétée localement avant une mise en production réelle. Champ 'voies' = ['langue','scientifique','technique'] (un établissement peut en couvrir plusieurs).",
+  "lycees": [
+    { "nom": "Lycée Général Leclerc", "ville": "Yaoundé", "type": "Publique", "voies": ["langue", "scientifique"], "series": ["A4", "C", "D"] },
+    { "nom": "Lycée Bilingue d'Application de Yaoundé (LBA)", "ville": "Yaoundé", "type": "Publique", "voies": ["langue", "scientifique"], "series": ["A4", "C", "D"] },
+    { "nom": "Collège Vogt", "ville": "Yaoundé", "type": "Privée", "voies": ["langue", "scientifique"], "series": ["A4", "C", "D"] },
+    { "nom": "Lycée de Nkolbisson", "ville": "Yaoundé", "type": "Publique", "voies": ["langue", "scientifique"], "series": ["A4", "D"] },
+    { "nom": "Lycée Technique de Nkolbisson", "ville": "Yaoundé", "type": "Publique", "voies": ["technique"], "series": ["F1", "F2", "F3", "G1", "G2", "G3"] },
+    { "nom": "CETIC d'Etoudi", "ville": "Yaoundé", "type": "Publique", "voies": ["technique"], "series": ["F1", "F3", "G2", "G3"] },
+    { "nom": "Lycée Bilingue de Mendong", "ville": "Yaoundé", "type": "Publique", "voies": ["langue", "scientifique"], "series": ["A4", "C", "D"] },
+    { "nom": "Institut Polyvalent Bilingue de Yaoundé", "ville": "Yaoundé", "type": "Privée", "voies": ["langue", "scientifique", "technique"], "series": ["A4", "D", "G3"] },
+
+    { "nom": "Lycée de New-Bell", "ville": "Douala", "type": "Publique", "voies": ["langue", "scientifique"], "series": ["A4", "C", "D"] },
+    { "nom": "Lycée Bilingue de Douala (Akwa)", "ville": "Douala", "type": "Publique", "voies": ["langue", "scientifique"], "series": ["A4", "C", "D"] },
+    { "nom": "Lycée Joss", "ville": "Douala", "type": "Publique", "voies": ["langue", "scientifique"], "series": ["A4", "D"] },
+    { "nom": "Lycée Technique de Douala-Bassa", "ville": "Douala", "type": "Publique", "voies": ["technique"], "series": ["F1", "F2", "F3", "G1", "G2", "G3"] },
+    { "nom": "CETIC d'Akwa", "ville": "Douala", "type": "Publique", "voies": ["technique"], "series": ["F3", "G2", "G3"] },
+    { "nom": "Collège Libermann", "ville": "Douala", "type": "Privée", "voies": ["langue", "scientifique"], "series": ["A4", "C", "D"] },
+    { "nom": "Institut Polyvalent de la Côte (IPC)", "ville": "Douala", "type": "Privée", "voies": ["langue", "scientifique", "technique"], "series": ["A4", "D", "G3"] },
+
+    { "nom": "Lycée Bilingue de Bafoussam", "ville": "Bafoussam", "type": "Publique", "voies": ["langue", "scientifique"], "series": ["A4", "C", "D"] },
+    { "nom": "Lycée Technique de Bafoussam", "ville": "Bafoussam", "type": "Publique", "voies": ["technique"], "series": ["F1", "F3", "G2", "G3"] },
+    { "nom": "Collège Notre-Dame de Bafoussam", "ville": "Bafoussam", "type": "Privée", "voies": ["langue", "scientifique"], "series": ["A4", "D"] },
+
+    { "nom": "Government Bilingual High School (GBHS) Bamenda", "ville": "Bamenda", "type": "Publique", "voies": ["langue", "scientifique"], "series": ["A4", "C", "D"] },
+    { "nom": "Government Technical High School (GTHS) Bamenda", "ville": "Bamenda", "type": "Publique", "voies": ["technique"], "series": ["F2", "F3", "G2", "G3"] },
+    { "nom": "Sacred Heart College Bamenda", "ville": "Bamenda", "type": "Privée", "voies": ["langue", "scientifique"], "series": ["A4", "D"] },
+
+    { "nom": "Lycée Bilingue de Garoua", "ville": "Garoua", "type": "Publique", "voies": ["langue", "scientifique"], "series": ["A4", "D"] },
+    { "nom": "Lycée Technique de Garoua", "ville": "Garoua", "type": "Publique", "voies": ["technique"], "series": ["F3", "G2", "G3"] },
+
+    { "nom": "Lycée Bilingue de Maroua", "ville": "Maroua", "type": "Publique", "voies": ["langue", "scientifique"], "series": ["A4", "D"] },
+    { "nom": "Lycée Technique de Maroua", "ville": "Maroua", "type": "Publique", "voies": ["technique"], "series": ["F3", "G2", "G3"] },
+
+    { "nom": "Lycée Bilingue de Bertoua", "ville": "Bertoua", "type": "Publique", "voies": ["langue", "scientifique"], "series": ["A4", "D"] },
+    { "nom": "Lycée Technique de Bertoua", "ville": "Bertoua", "type": "Publique", "voies": ["technique"], "series": ["F3", "G3"] },
+
+    { "nom": "Lycée Bilingue d'Ebolowa", "ville": "Ebolowa", "type": "Publique", "voies": ["langue", "scientifique"], "series": ["A4", "D"] },
+    { "nom": "Lycée Technique d'Ebolowa", "ville": "Ebolowa", "type": "Publique", "voies": ["technique"], "series": ["F3", "G3"] },
+
+    { "nom": "Government Bilingual High School (GBHS) Buea", "ville": "Buea", "type": "Publique", "voies": ["langue", "scientifique"], "series": ["A4", "C", "D"] },
+    { "nom": "Government Technical College Buea", "ville": "Buea", "type": "Publique", "voies": ["technique"], "series": ["F2", "F3", "G3"] },
+
+    { "nom": "Government Bilingual High School (GBHS) Limbe", "ville": "Limbe", "type": "Publique", "voies": ["langue", "scientifique"], "series": ["A4", "D"] },
+
+    { "nom": "Lycée Bilingue de Ngaoundéré", "ville": "Ngaoundéré", "type": "Publique", "voies": ["langue", "scientifique"], "series": ["A4", "D"] },
+    { "nom": "Lycée Technique de Ngaoundéré", "ville": "Ngaoundéré", "type": "Publique", "voies": ["technique"], "series": ["F3", "G3"] },
+
+    { "nom": "Lycée Bilingue de Kribi", "ville": "Kribi", "type": "Publique", "voies": ["langue", "scientifique"], "series": ["A4", "D"] },
+
+    { "nom": "Lycée Bilingue de Dschang", "ville": "Dschang", "type": "Publique", "voies": ["langue", "scientifique"], "series": ["A4", "D"] },
+    { "nom": "Lycée Technique de Dschang", "ville": "Dschang", "type": "Publique", "voies": ["technique"], "series": ["F3", "G3"] }
+  ]
+}

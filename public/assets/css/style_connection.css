@@ -1,0 +1,150 @@
+/* Réinitialisation de base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #1f293a;
+  overflow: hidden;
+}
+
+.conteneur-global {
+  position: relative;
+  width: 600px;
+  height: 600px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.boite {
+  position: relative;
+  width: 256px;
+  height: 256px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.boite span {
+  position: absolute;
+  left: 0;
+  width: 32px;
+  height: 6px;
+  background: #2c4766;
+  border-radius: 8px;
+  transform-origin: 128px;
+  transform: scale(2.2) rotate(calc(var(--i) * (360deg / 50)));
+  animation: animateblink 3s linear infinite;
+  animation-delay: calc(var(--i) * (3s / 50));
+}
+
+@keyframes animateblink {
+  0% {
+    background: #0ef;
+    box-shadow: 0 0 10px #0ef, 0 0 20px #0ef;
+  }
+
+  25% {
+    background: #2c4766;
+    box-shadow: none;
+  }
+}
+
+/* Style du formulaire au centre */
+.formulaire {
+  position: absolute;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  z-index: 10;
+}
+
+.titre {
+  font-size: 2.2em;
+  color: #0ef;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.groupe-saisie {
+  width: 100%;
+}
+
+.groupe-saisie input {
+  width: 100%;
+  padding: 15px 25px;
+  background: transparent;
+  border: 2px solid #fff;
+  border-radius: 40px;
+  color: #fff;
+  font-size: 1.1em;
+  outline: none;
+  transition: 0.3s;
+}
+
+.groupe-saisie input:focus {
+  border-color: #0ef;
+}
+
+.options {
+  text-align: center;
+}
+
+.lien-oubli {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.85em;
+  opacity: 0.7;
+}
+
+.bouton-connexion {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #0ef;
+  color: #1f293a;
+  font-weight: 600;
+  font-size: 1.1em;
+  border-radius: 40px;
+  cursor: pointer;
+  box-shadow: 0 0 15px #0ef;
+  transition: 0.3s;
+}
+
+.bouton-connexion:hover {
+  box-shadow: 0 0 25px #0ef;
+  transform: scale(1.02);
+}
+
+.pied-formulaire {
+  text-align: center;
+  margin-top: 5px;
+}
+
+.lien-cyan {
+  color: #0ef;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.lien-cyan:hover {
+  text-decoration: underline;
+}

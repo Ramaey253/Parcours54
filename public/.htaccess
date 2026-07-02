@@ -1,0 +1,12 @@
+# ================================================================
+# public/.htaccess
+# ================================================================
+# Empêche l'accès direct au dossier assets/img/
+# et active la compression pour de meilleures performances.
+# ================================================================
+
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript
+</IfModule>
+
+Options -Indexes

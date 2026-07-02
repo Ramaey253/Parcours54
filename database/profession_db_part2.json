@@ -1,0 +1,1082 @@
+{
+  "domaines_suite": [
+    {
+      "id": "D06",
+      "nom": "Finance, Économie, Banque & Assurance",
+      "rang": 6,
+      "description": "Gestion financière, comptabilité, banque, assurance, économie et audit",
+      "professions": [
+        {
+          "id": "P050",
+          "nom": "Expert-Comptable / Commissaire aux Comptes",
+          "description": "Tenue, contrôle, certification des comptes d'entreprises et conseil fiscal",
+          "niveau_entree": "BAC / GCE A/L",
+          "duree_formation": "5 à 8 ans (Licence + DESCOGEF/DEC + stage professionnel)",
+          "diplome": "DESCOGEF (Diplôme Supérieur de Comptabilité et de Gestion Financière) ou DEC",
+          "opportunites": ["Cabinets d'expertise comptable (Deloitte, PwC, EY, KPMG Cameroun)","Grandes entreprises","Commissariat aux comptes","Audit interne"],
+          "salaire_cameroun_fcfa": "200 000 - 1 500 000",
+          "debouches_cameroun": "Très forte demande (marché très sous-développé)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "FSEG - Faculté des Sciences Économiques et de Gestion - Université de Yaoundé II", "ville": "Yaoundé"},
+              {"nom": "FSEG - Université de Douala", "ville": "Douala"},
+              {"nom": "FSEG - Université de Dschang", "ville": "Dschang"},
+              {"nom": "ESSEC - École Supérieure des Sciences Économiques et Commerciales - Université de Douala", "ville": "Douala"}
+            ],
+            "prives": [
+              {"nom": "SUP DE CO - École Supérieure de Commerce et de Gestion", "ville": "Yaoundé"},
+              {"nom": "ESCGY - École Supérieure de Commerce et de Gestion de Yaoundé", "ville": "Yaoundé"},
+              {"nom": "ESSFAR - École Supérieure des Sciences de la Finance et des Risques", "ville": "Yaoundé"},
+              {"nom": "ISCG - Institut Supérieur de Commerce et de Gestion", "ville": "Douala"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "INTEC - Institut National des Techniques Économiques et Comptables", "pays": "France", "continent": "Europe"},
+            {"nom": "HEC Paris", "pays": "France", "continent": "Europe"},
+            {"nom": "ESCA École de Management", "pays": "Maroc", "continent": "Afrique"},
+            {"nom": "CESAG - Centre Africain d'Études Supérieures en Gestion", "pays": "Sénégal", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P051",
+          "nom": "Banquier / Analyste Financier / Credit Analyst",
+          "description": "Gestion des opérations bancaires, analyse des risques et conseil financier aux entreprises et particuliers",
+          "niveau_entree": "BAC / GCE A/L",
+          "duree_formation": "3 à 5 ans",
+          "diplome": "Licence / Master en Finance et Banque",
+          "opportunites": ["BICEC","Afriland First Bank","SCB Cameroun","BEAC","CCA Bank","Filiales bancaires internationales"],
+          "salaire_cameroun_fcfa": "150 000 - 700 000",
+          "debouches_cameroun": "Bonne demande (secteur bancaire en forte expansion)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "FSEG - Université de Yaoundé II", "ville": "Yaoundé"},
+              {"nom": "ESSEC - Université de Douala", "ville": "Douala"}
+            ],
+            "prives": [
+              {"nom": "SUP DE CO", "ville": "Yaoundé"},
+              {"nom": "ESSFAR - Finance et Risques", "ville": "Yaoundé"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "Université Paris-Dauphine - Finance", "pays": "France", "continent": "Europe"},
+            {"nom": "EDHEC Business School", "pays": "France", "continent": "Europe"},
+            {"nom": "HEC Montréal - Finance", "pays": "Canada", "continent": "Amérique du Nord"}
+          ]
+        },
+        {
+          "id": "P052",
+          "nom": "Économiste / Conseiller Économique",
+          "description": "Analyse des systèmes économiques, modélisation et conseil aux gouvernements, entreprises et organisations",
+          "niveau_entree": "BAC / GCE A/L",
+          "duree_formation": "5 à 8 ans",
+          "diplome": "Master / Doctorat en Économie",
+          "opportunites": ["Ministères (MINFI, MINEPAT)","Banque Mondiale","FMI","BAD","Banques","Universités","Think tanks","ONG"],
+          "salaire_cameroun_fcfa": "200 000 - 1 000 000",
+          "debouches_cameroun": "Bonne demande dans le secteur public, ONG et organisations de développement",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "FSEG - Université de Yaoundé II", "ville": "Yaoundé"},
+              {"nom": "FSEG - Université de Douala", "ville": "Douala"},
+              {"nom": "IFORD - Institut de Formation et de Recherche Démographiques", "ville": "Yaoundé"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "Université Paris I - Panthéon-Sorbonne - Économie", "pays": "France", "continent": "Europe"},
+            {"nom": "London School of Economics (LSE)", "pays": "Royaume-Uni", "continent": "Europe"},
+            {"nom": "École d'Économie de Paris (PSE)", "pays": "France", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P053",
+          "nom": "Actuaire",
+          "description": "Calcul et modélisation des risques financiers et assurantiels (probabilités, tables de mortalité, réserves)",
+          "niveau_entree": "BAC C/D (Mathématiques avancées requises) / GCE A/L Maths",
+          "duree_formation": "5 ans",
+          "diplome": "Master en Actuariat / Diplôme d'Actuaire (reconnu CNAM/IAA)",
+          "opportunites": ["Compagnies d'assurance","Fonds de pension","Banques","Consulting actuariel","Réassurance"],
+          "salaire_cameroun_fcfa": "300 000 - 1 500 000",
+          "debouches_cameroun": "Extrêmement rare, marché très porteur. Presque aucun actuaire camerounais.",
+          "etablissements_cameroun": {
+            "publics": [],
+            "prives": [],
+            "note": "Aucune formation d'actuariat au Cameroun. Recommandé: ISSEA pour les bases, puis formation à l'étranger."
+          },
+          "etablissements_etranger": [
+            {"nom": "ISUP - Institut de Statistiques de l'Université de Paris", "pays": "France", "continent": "Europe"},
+            {"nom": "ENSAE ParisTech - Actuariat", "pays": "France", "continent": "Europe"},
+            {"nom": "Université de Lausanne - HEC - Actuariat", "pays": "Suisse", "continent": "Europe"},
+            {"nom": "ISSEA - Institut Sous-Régional de Statistiques et d'Économie Appliquée (Yaoundé)", "pays": "Cameroun", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P054",
+          "nom": "Statisticien / Démographe",
+          "description": "Collecte, traitement, analyse et interprétation des données statistiques et démographiques",
+          "niveau_entree": "BAC C/D / GCE A/L Mathématiques",
+          "duree_formation": "3 à 5 ans",
+          "diplome": "Licence / Master en Statistique / Démographie",
+          "opportunites": ["INS (Institut National de la Statistique)","Ministères","BEAC","PNUD","FAO","OMS","ONG"],
+          "salaire_cameroun_fcfa": "150 000 - 600 000",
+          "debouches_cameroun": "Bonne demande dans le secteur public et les organisations de développement",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ISSEA - Institut Sous-Régional de Statistiques et d'Économie Appliquée - Yaoundé", "ville": "Yaoundé"},
+              {"nom": "Département de Mathématiques-Informatique - Université de Yaoundé I", "ville": "Yaoundé"},
+              {"nom": "IFORD - Institut de Formation et de Recherche Démographiques - Yaoundé", "ville": "Yaoundé"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "ENSEA Abidjan - École Nationale Supérieure de Statistiques", "pays": "Côte d'Ivoire", "continent": "Afrique"},
+            {"nom": "ENSAE ParisTech", "pays": "France", "continent": "Europe"},
+            {"nom": "ISE - Institut des Sciences et Économique de Dakar", "pays": "Sénégal", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P055",
+          "nom": "Assureur / Courtier en Assurance",
+          "description": "Vente, gestion et conseil en produits d'assurance (vie, dommages, responsabilité, santé)",
+          "niveau_entree": "BAC / GCE A/L",
+          "duree_formation": "3 à 5 ans",
+          "diplome": "Licence / Master en Assurance / Finance",
+          "opportunites": ["Compagnies d'assurance (ACTIVA, NSIA, AXA Cameroun)","Courtage","Bancassurance"],
+          "salaire_cameroun_fcfa": "100 000 - 500 000",
+          "debouches_cameroun": "Bonne demande (secteur assurance en croissance)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "FSEG - Université de Yaoundé II", "ville": "Yaoundé"}
+            ],
+            "prives": [
+              {"nom": "ESSFAR - Assurance et Risques", "ville": "Yaoundé"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "ENASS - École Nationale d'Assurances - Paris", "pays": "France", "continent": "Europe"},
+            {"nom": "CESAG - Dakar - Assurance", "pays": "Sénégal", "continent": "Afrique"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D07",
+      "nom": "Agriculture, Élevage, Forêt & Environnement",
+      "rang": 7,
+      "description": "Production agricole, élevage, pêche, foresterie et gestion durable de l'environnement",
+      "professions": [
+        {
+          "id": "P056",
+          "nom": "Ingénieur Agronome",
+          "description": "Développement et amélioration des techniques de production agricole, gestion des exploitations",
+          "niveau_entree": "BAC C/D / GCE A/L Sciences",
+          "duree_formation": "5 ans",
+          "diplome": "Diplôme d'Ingénieur Agronome",
+          "opportunites": ["MINADER","SODECOTON","CDC","Agro-industries","IRAD","ONG agricoles","FAO","Coopératives"],
+          "salaire_cameroun_fcfa": "120 000 - 500 000",
+          "debouches_cameroun": "Très forte demande (agriculture = 1er secteur économique, 70% des actifs)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "FASA - Faculté d'Agronomie et des Sciences Agricoles - Université de Dschang", "ville": "Dschang"},
+              {"nom": "Université de Ngaoundéré - Département Agriculture", "ville": "Ngaoundéré"},
+              {"nom": "ENSAI - École Nationale Supérieure des Sciences Agro-Industrielles - Ngaoundéré", "ville": "Ngaoundéré"},
+              {"nom": "Institut Supérieur du Sahel (ISS) - Université de Maroua", "ville": "Maroua"}
+            ],
+            "prives": [
+              {"nom": "ISSAEER - Institut Supérieur des Sciences Agronomiques et de l'Environnement", "ville": "Multiple"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "AgroParisTech", "pays": "France", "continent": "Europe"},
+            {"nom": "Université de Wageningen (WUR)", "pays": "Pays-Bas", "continent": "Europe"},
+            {"nom": "Université Félix Houphouët-Boigny - Agronomie", "pays": "Côte d'Ivoire", "continent": "Afrique"},
+            {"nom": "Université Laval - Sciences de l'Agriculture", "pays": "Canada", "continent": "Amérique du Nord"},
+            {"nom": "Makerere University - Agriculture", "pays": "Ouganda", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P057",
+          "nom": "Ingénieur des Eaux et Forêts",
+          "description": "Gestion durable des forêts, des ressources en eau, de la faune sauvage et des aires protégées",
+          "niveau_entree": "BAC C/D / GCE A/L Sciences",
+          "duree_formation": "5 ans",
+          "diplome": "Diplôme d'Ingénieur des Eaux et Forêts",
+          "opportunites": ["MINFOF","Sociétés forestières certifiées FSC","WWF","WCS","REDD+","PNUE","UICN"],
+          "salaire_cameroun_fcfa": "150 000 - 600 000",
+          "debouches_cameroun": "Bonne demande (2ème massif forestier tropical mondial au bassin du Congo)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "FASA - Université de Dschang - Eaux et Forêts", "ville": "Dschang"},
+              {"nom": "ENEF - École Nationale des Eaux et Forêts de Mbalmayo", "ville": "Mbalmayo"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "AgroParisTech - Département Foresterie", "pays": "France", "continent": "Europe"},
+            {"nom": "Université Laval - Foresterie", "pays": "Canada", "continent": "Amérique du Nord"},
+            {"nom": "CIFOR - Centre de Recherche Forestière Internationale (stages)", "pays": "Indonésie", "continent": "Asie"}
+          ]
+        },
+        {
+          "id": "P058",
+          "nom": "Éleveur / Ingénieur en Zootechnie",
+          "description": "Spécialiste de l'élevage animal, de la production animale et de la nutrition des animaux",
+          "niveau_entree": "BAC C/D / GCE A/L Sciences",
+          "duree_formation": "5 ans",
+          "diplome": "Diplôme d'Ingénieur Zootechnicien / Agronome option Élevage",
+          "opportunites": ["MINEPIA","Industries laitières","Aviculture","Pisciculture","Sociétés d'élevage","SODECOTON"],
+          "salaire_cameroun_fcfa": "120 000 - 450 000",
+          "debouches_cameroun": "Forte demande (Adamaoua, Nord - importants bassins d'élevage)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "FASA - Université de Dschang - Zootechnie", "ville": "Dschang"},
+              {"nom": "École des Sciences et Médecine Vétérinaires - Ngaoundéré", "ville": "Ngaoundéré"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "AgroParisTech - Zootechnie", "pays": "France", "continent": "Europe"},
+            {"nom": "EISMV de Dakar - Zootechnie", "pays": "Sénégal", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P059",
+          "nom": "Pêcheur Professionnel / Aquaculteur",
+          "description": "Pêche maritime ou continentale professionnelle et élevage aquacole",
+          "niveau_entree": "BEPC/GCE O/L (Technicien) ou BAC (Ingénieur)",
+          "duree_formation": "2 à 5 ans",
+          "diplome": "BTS Pêche / Diplôme d'Ingénieur en Halieutique et Aquaculture",
+          "opportunites": ["Pêche artisanale","Industrie halieutique","Aquaculture","Exportation de poissons"],
+          "salaire_cameroun_fcfa": "80 000 - 350 000",
+          "debouches_cameroun": "Forte demande (côte atlantique, lacs et fleuves)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "FASA - Université de Dschang - option Pêche et Aquaculture", "ville": "Dschang"},
+              {"nom": "Centre National de Développement de la Pêche et de l'Aquaculture - Kribi", "ville": "Kribi"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "Université de Brest - Halieutique et Aquaculture", "pays": "France", "continent": "Europe"},
+            {"nom": "Université d'Abidjan - Halieutique", "pays": "Côte d'Ivoire", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P060",
+          "nom": "Écologiste / Ingénieur Environnementaliste",
+          "description": "Étude et protection des écosystèmes, évaluation d'impact environnemental et développement durable",
+          "niveau_entree": "BAC C/D / GCE A/L Sciences",
+          "duree_formation": "5 ans",
+          "diplome": "Master en Écologie / Sciences de l'Environnement / Génie de l'Environnement",
+          "opportunites": ["ONG environnement (WWF, WCS, Birdlife)","Bureaux d'études","MINEPDED","PNUD","PNUE","Cabinets EIE"],
+          "salaire_cameroun_fcfa": "100 000 - 500 000",
+          "debouches_cameroun": "Demande croissante (REDD+, développement durable, certification forestière FSC)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Faculté des Sciences - Université de Yaoundé I - Biologie de l'Environnement", "ville": "Yaoundé"},
+              {"nom": "Université de Dschang - Sciences Biologiques et Environnement", "ville": "Dschang"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "Université Montpellier 2 - Écologie et Biosciences", "pays": "France", "continent": "Europe"},
+            {"nom": "Université de Wageningen - Environmental Sciences", "pays": "Pays-Bas", "continent": "Europe"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D08",
+      "nom": "Communication, Journalisme & Médias",
+      "rang": 8,
+      "description": "Information, journalisme, relations publiques, audiovisuel, communication numérique",
+      "professions": [
+        {
+          "id": "P061",
+          "nom": "Journaliste / Reporter",
+          "description": "Collecte, vérification, traitement et diffusion de l'information via les médias écrits, audiovisuels ou numériques",
+          "niveau_entree": "BAC / GCE A/L",
+          "duree_formation": "3 à 5 ans",
+          "diplome": "Licence / Master en Journalisme / Communication",
+          "opportunites": ["CRTV","Cameroon Tribune","Canal 2","STV","Presse numérique (237online, Actu Cameroun)","Agences (AFP, Reuters)"],
+          "salaire_cameroun_fcfa": "80 000 - 400 000",
+          "debouches_cameroun": "Marché difficile mais en transformation numérique",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ESSTIC - École Supérieure des Sciences et Techniques de l'Information et de la Communication - Université de Yaoundé II", "ville": "Yaoundé"}
+            ],
+            "prives": [
+              {"nom": "ISIC - Institut des Sciences de l'Information et de la Communication - UCAC", "ville": "Yaoundé"},
+              {"nom": "Plusieurs instituts privés de communication et journalisme", "ville": "Multiple"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "CELSA - École des Hautes Études en Sciences de l'Information et de la Communication - Paris", "pays": "France", "continent": "Europe"},
+            {"nom": "Sciences Po Paris - École de Journalisme", "pays": "France", "continent": "Europe"},
+            {"nom": "ISTC - Institut Supérieur des Sciences de la Communication - Abidjan", "pays": "Côte d'Ivoire", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P062",
+          "nom": "Chargé de Communication / Responsable Relations Presse",
+          "description": "Gestion de l'image institutionnelle et de la communication externe d'une organisation",
+          "niveau_entree": "BAC / GCE A/L",
+          "duree_formation": "3 à 5 ans",
+          "diplome": "Licence / Master en Communication des Organisations",
+          "opportunites": ["Grandes entreprises","ONG","Gouvernements","Ambassades","Agences de communication et de publicité"],
+          "salaire_cameroun_fcfa": "100 000 - 500 000",
+          "debouches_cameroun": "Forte demande dans le secteur privé formalisé",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ESSTIC - Université de Yaoundé II", "ville": "Yaoundé"}
+            ],
+            "prives": [
+              {"nom": "Plusieurs instituts privés de communication", "ville": "Yaoundé/Douala"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "CELSA Paris", "pays": "France", "continent": "Europe"},
+            {"nom": "ISCOM - Institut Supérieur de Communication", "pays": "France", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P063",
+          "nom": "Réalisateur / Cinéaste / Producteur Audiovisuel",
+          "description": "Conception, réalisation et production d'oeuvres audiovisuelles (films, documentaires, publicités, clips)",
+          "niveau_entree": "BAC / GCE A/L",
+          "duree_formation": "3 à 5 ans",
+          "diplome": "Licence / Master en Cinéma et Audiovisuel",
+          "opportunites": ["Production audiovisuelle indépendante","Publicité","CRTV","Plateformes de streaming (Netflix Africa)","Événementiel"],
+          "salaire_cameroun_fcfa": "80 000 - 1 000 000 (très variable)",
+          "debouches_cameroun": "Marché en développement rapide (essor du cinéma africain)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ESSTIC - Section Audiovisuel - Université de Yaoundé II", "ville": "Yaoundé"}
+            ],
+            "prives": [
+              {"nom": "Quelques formations privées en audiovisuel", "ville": "Yaoundé/Douala"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "La Fémis - École Nationale Supérieure des Métiers de l'Image et du Son", "pays": "France", "continent": "Europe"},
+            {"nom": "INA - Institut National de l'Audiovisuel - Paris", "pays": "France", "continent": "Europe"},
+            {"nom": "ESAV - École Supérieure des Arts Visuels de Marrakech", "pays": "Maroc", "continent": "Afrique"},
+            {"nom": "UCLA Film School", "pays": "USA", "continent": "Amérique du Nord"}
+          ]
+        },
+        {
+          "id": "P064",
+          "nom": "Community Manager / Responsable Réseaux Sociaux",
+          "description": "Gestion des présences numériques et des communautés en ligne d'une marque ou organisation",
+          "niveau_entree": "BAC / GCE A/L",
+          "duree_formation": "2 à 3 ans",
+          "diplome": "Licence en Communication Numérique / Marketing Digital",
+          "opportunites": ["Agences digitales","Entreprises","Startups","Médias en ligne","Freelance"],
+          "salaire_cameroun_fcfa": "80 000 - 300 000",
+          "debouches_cameroun": "Forte demande avec la digitalisation croissante",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ESSTIC - Université de Yaoundé II", "ville": "Yaoundé"}
+            ],
+            "prives": [
+              {"nom": "Formations courtes en marketing digital dans plusieurs instituts", "ville": "Yaoundé/Douala"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "ISCOM Paris - Marketing Digital", "pays": "France", "continent": "Europe"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D09",
+      "nom": "Arts, Culture, Design & Artisanat",
+      "rang": 9,
+      "description": "Arts plastiques, musique, danse, cinéma, patrimoine culturel, design et artisanat traditionnel",
+      "professions": [
+        {
+          "id": "P065",
+          "nom": "Artiste Plasticien / Peintre / Sculpteur",
+          "description": "Création d'oeuvres visuelles (peinture, sculpture, installation, photographie artistique)",
+          "niveau_entree": "BAC (toutes séries) / GCE A/L - Talent artistique valorisé",
+          "duree_formation": "3 à 5 ans",
+          "diplome": "Licence / Master en Arts Plastiques / Beaux-Arts / DNSEP",
+          "opportunites": ["Galeries d'art","Expositions nationales et internationales","Enseignement artistique","Décoration intérieure","Design"],
+          "salaire_cameroun_fcfa": "Variable (50 000 - 500 000+)",
+          "debouches_cameroun": "Marché difficile mais potentiel culturel très fort",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Université de Yaoundé I - Département des Arts", "ville": "Yaoundé"}
+            ],
+            "prives": [
+              {"nom": "Institut National des Arts (INA) de Yaoundé", "ville": "Yaoundé"},
+              {"nom": "Académies et écoles d'art privées", "ville": "Yaoundé/Douala"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "École Nationale Supérieure des Beaux-Arts de Paris (ENSBA)", "pays": "France", "continent": "Europe"},
+            {"nom": "École des Arts Décoratifs de Paris (EnsAD)", "pays": "France", "continent": "Europe"},
+            {"nom": "School of the Art Institute of Chicago", "pays": "USA", "continent": "Amérique du Nord"},
+            {"nom": "École Supérieure des Beaux-Arts de Dakar (ESBA)", "pays": "Sénégal", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P066",
+          "nom": "Musicien / Chanteur / Compositeur",
+          "description": "Interprétation ou composition musicale dans divers genres (afrobeat, makossa, bikutsi, classique, jazz)",
+          "niveau_entree": "Talent musical (aucun diplôme requis) + formation conservatoire recommandée",
+          "duree_formation": "4 à 8 ans (Conservatoire ou École de Musique)",
+          "diplome": "Diplôme de Conservatoire / Licence en Musicologie",
+          "opportunites": ["Spectacles vivants","Enregistrements (labels)","Enseignement musical","Publicité et jingles","Cinéma et TV"],
+          "salaire_cameroun_fcfa": "Très variable",
+          "debouches_cameroun": "Marché vivant (musique camerounaise reconnue mondialement - Makossa, Bikutsi)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Université de Yaoundé I - Département de Musicologie", "ville": "Yaoundé"}
+            ],
+            "prives": [
+              {"nom": "Conservatoire de Musique de Yaoundé", "ville": "Yaoundé"},
+              {"nom": "Académies de musique privées", "ville": "Multiple"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "CNSM - Conservatoire National Supérieur de Musique de Paris", "pays": "France", "continent": "Europe"},
+            {"nom": "Berklee College of Music", "pays": "USA", "continent": "Amérique du Nord"},
+            {"nom": "ISBA - Institut Supérieur des Beaux-Arts d'Abidjan", "pays": "Côte d'Ivoire", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P067",
+          "nom": "Designer Graphique / Infographiste",
+          "description": "Création visuelle pour la communication (logos, affiches, identité de marque, mise en page, interfaces)",
+          "niveau_entree": "BAC / GCE A/L",
+          "duree_formation": "2 à 4 ans",
+          "diplome": "BTS / Licence en Design Graphique / Arts Appliqués",
+          "opportunites": ["Agences de publicité","Freelance","Entreprises","Médias","Édition","Impression"],
+          "salaire_cameroun_fcfa": "80 000 - 400 000",
+          "debouches_cameroun": "Forte demande avec la digitalisation croissante des entreprises",
+          "etablissements_cameroun": {
+            "publics": [],
+            "prives": [
+              {"nom": "ISTDI Douala - Design Graphique et Numérique", "ville": "Douala"},
+              {"nom": "Plusieurs instituts privés de design", "ville": "Yaoundé/Douala"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "Gobelins l'École de l'Image", "pays": "France", "continent": "Europe"},
+            {"nom": "ESAD - École Supérieure d'Art et Design", "pays": "France", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P068",
+          "nom": "Styliste / Créateur de Mode / Couturier",
+          "description": "Conception et création de vêtements, accessoires et collections de mode africaine et internationale",
+          "niveau_entree": "BAC / GCE A/L (artistique ou général)",
+          "duree_formation": "2 à 4 ans",
+          "diplome": "BTS / Licence en Stylisme-Modélisme / Design de Mode",
+          "opportunites": ["Maisons de couture","Prêt-à-porter","Industrie textile","Enseignement","Freelance","Mode africaine"],
+          "salaire_cameroun_fcfa": "80 000 - 500 000+",
+          "debouches_cameroun": "Marché de la mode africaine en forte croissance internationale",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Lycées Techniques - Section Arts Appliqués et Mode", "ville": "Multiple"}
+            ],
+            "prives": [
+              {"nom": "Écoles de mode et couture privées (Yaoundé et Douala)", "ville": "Yaoundé/Douala"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "Institut Français de la Mode (IFM)", "pays": "France", "continent": "Europe"},
+            {"nom": "ESMOD Paris", "pays": "France", "continent": "Europe"},
+            {"nom": "Académie Internationale de Coupe de Paris (AICP)", "pays": "France", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P069",
+          "nom": "Artisan / Maître Artisan (Céramique, Tissage, Sculpture sur Bois)",
+          "description": "Production artisanale de produits culturels et traditionnels camerounais à forte valeur ajoutée",
+          "niveau_entree": "Aucun diplôme requis (apprentissage traditionnel ou CAP Artisanat)",
+          "duree_formation": "1 à 5 ans",
+          "diplome": "CAP Artisanat / Brevet de Maître Artisan",
+          "opportunites": ["Marchés artisanaux","Exportation","Tourisme culturel","Musées","Coopératives","Boutiques en ligne"],
+          "salaire_cameroun_fcfa": "50 000 - 500 000 (très variable)",
+          "debouches_cameroun": "Potentiel fort lié au tourisme et à la diaspora",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Centre d'Artisanat de Yaoundé (ARTISANAT)", "ville": "Yaoundé"},
+              {"nom": "Centres d'Artisanat régionaux (Foumban, Bafoussam, etc.)", "ville": "Multiple"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": []
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "nom": "Tourisme, Hôtellerie & Restauration",
+      "rang": 10,
+      "description": "Accueil, hébergement, restauration et gestion des activités touristiques et de loisirs",
+      "professions": [
+        {
+          "id": "P070",
+          "nom": "Directeur / Manager d'Hôtel",
+          "description": "Direction et gestion globale d'un établissement hôtelier (hébergement, restauration, services)",
+          "niveau_entree": "BAC / GCE A/L",
+          "duree_formation": "3 à 5 ans",
+          "diplome": "BTS / Licence / Master en Hôtellerie-Restauration / Management Hôtelier",
+          "opportunites": ["Hôtels internationaux (Hilton, Pullman Yaoundé, Movenpick)","Tourisme d'affaires","Resorts","Agences de voyages"],
+          "salaire_cameroun_fcfa": "100 000 - 600 000",
+          "debouches_cameroun": "Bonne demande (tourisme d'affaires en expansion à Yaoundé et Douala)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "École Supérieure d'Hôtellerie et de Restauration - Université de Yaoundé I", "ville": "Yaoundé"}
+            ],
+            "prives": [
+              {"nom": "ACHAS Higher Institute of Sustainable Tourism, Hospitality and Business Management", "ville": "Sud-Ouest"},
+              {"nom": "ISTHR - Institut Supérieur de Tourisme, d'Hôtellerie et de Restauration", "ville": "Yaoundé/Douala"},
+              {"nom": "Plusieurs écoles hôtelières privées", "ville": "Multiple"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "EHL - École Hôtelière de Lausanne (référence mondiale)", "pays": "Suisse", "continent": "Europe"},
+            {"nom": "Institut Paul Bocuse", "pays": "France", "continent": "Europe"},
+            {"nom": "Vatel Abidjan", "pays": "Côte d'Ivoire", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P071",
+          "nom": "Chef Cuisinier / Restaurateur",
+          "description": "Création culinaire, direction d'une cuisine professionnelle et gestion d'un restaurant",
+          "niveau_entree": "BEPC/GCE O/L (CAP) ou BAC (BTS)",
+          "duree_formation": "2 à 4 ans",
+          "diplome": "CAP Cuisine / BTS Hôtellerie-Restauration / Diplôme de Cuisinier",
+          "opportunites": ["Restaurants","Hôtels","Traiteur","Chef privé","Création d'entreprise","Cuisine fusion africaine"],
+          "salaire_cameroun_fcfa": "80 000 - 700 000",
+          "debouches_cameroun": "Forte demande (restauration et traiteurs en pleine expansion)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Lycées Techniques - Section Hôtellerie-Restauration", "ville": "Multiple"},
+              {"nom": "Centre de Formation aux Métiers de l'Hôtellerie", "ville": "Yaoundé"}
+            ],
+            "prives": [
+              {"nom": "Écoles de cuisine et hôtellerie privées", "ville": "Yaoundé/Douala"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "Ferrandi Paris - École Française de Gastronomie et Hôtellerie", "pays": "France", "continent": "Europe"},
+            {"nom": "Institut Paul Bocuse - Lyon", "pays": "France", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P072",
+          "nom": "Guide Touristique / Accompagnateur de Voyages",
+          "description": "Accompagnement et information des touristes lors de la découverte des sites naturels, culturels et historiques",
+          "niveau_entree": "BAC / GCE A/L + maîtrise de langues étrangères",
+          "duree_formation": "2 à 3 ans",
+          "diplome": "BTS / Licence en Tourisme et Guidage",
+          "opportunites": ["Agences de voyage","Parcs nationaux (Waza, Dja, Lobéké)","Offices de tourisme","Freelance","Écotourisme"],
+          "salaire_cameroun_fcfa": "60 000 - 300 000",
+          "debouches_cameroun": "Fort potentiel (Cameroun = Afrique en miniature: immense diversité naturelle et culturelle)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "École Supérieure de Tourisme - Université de Yaoundé I", "ville": "Yaoundé"}
+            ],
+            "prives": [
+              {"nom": "ITHC - Institut de Tourisme et d'Hôtellerie du Cameroun", "ville": "Yaoundé"},
+              {"nom": "Plusieurs instituts privés de tourisme", "ville": "Multiple"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "CIFT - Centre International de Formation Touristique", "pays": "Côte d'Ivoire", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P073",
+          "nom": "Agent de Voyage / Responsable Agence de Voyages",
+          "description": "Organisation et vente de voyages, séjours, circuits et réservations pour les particuliers et entreprises",
+          "niveau_entree": "BAC / GCE A/L",
+          "duree_formation": "2 à 3 ans",
+          "diplome": "BTS Tourisme / Licence en Management du Tourisme",
+          "opportunites": ["Agences de voyages","Tour-opérateurs","Compagnies aériennes","IATA"],
+          "salaire_cameroun_fcfa": "80 000 - 300 000",
+          "debouches_cameroun": "Marché en croissance (voyages d'affaires, diaspora)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "École Supérieure de Tourisme - Université de Yaoundé I", "ville": "Yaoundé"}
+            ],
+            "prives": [
+              {"nom": "Instituts de tourisme privés", "ville": "Yaoundé/Douala"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "ESCAET - École Supérieure du Commerce Extérieur et des Techniques d'Exportation - Tourisme", "pays": "France", "continent": "Europe"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "nom": "Sciences Sociales, Psychologie & Travail Social",
+      "rang": 11,
+      "description": "Psychologie, sociologie, anthropologie, travail social et sciences humaines appliquées",
+      "professions": [
+        {
+          "id": "P074",
+          "nom": "Psychologue Clinicien",
+          "description": "Accompagnement thérapeutique et diagnostic des troubles psychologiques par des thérapies verbales",
+          "niveau_entree": "BAC / GCE A/L",
+          "duree_formation": "5 à 7 ans (Master + stage clinique obligatoire)",
+          "diplome": "Master en Psychologie Clinique et Psychopathologie",
+          "opportunites": ["Hôpitaux (Hôpital Jamot, etc.)","Cabinets privés","ONG","Prisons","Écoles","Entreprises (RH)","Centre de réhabilitation"],
+          "salaire_cameroun_fcfa": "100 000 - 500 000",
+          "debouches_cameroun": "Très forte demande (santé mentale fortement sous-traitée au Cameroun)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Département de Psychologie - Université de Yaoundé I", "ville": "Yaoundé"},
+              {"nom": "Université de Buea - Department of Psychology", "ville": "Buea"}
+            ],
+            "prives": [
+              {"nom": "UCAC - Département de Psychologie", "ville": "Yaoundé"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "Université Paris V René Descartes - Institut de Psychologie", "pays": "France", "continent": "Europe"},
+            {"nom": "Université de Montréal - Psychologie Clinique", "pays": "Canada", "continent": "Amérique du Nord"},
+            {"nom": "Université de Genève - Psychologie", "pays": "Suisse", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P075",
+          "nom": "Psychologue du Travail / Consultant RH",
+          "description": "Application de la psychologie dans les organisations pour améliorer les conditions de travail et la performance",
+          "niveau_entree": "BAC / GCE A/L",
+          "duree_formation": "5 ans",
+          "diplome": "Master en Psychologie du Travail et des Organisations",
+          "opportunites": ["Grandes entreprises (RH)","Cabinets de conseil","Organisations internationales","Recrutement"],
+          "salaire_cameroun_fcfa": "150 000 - 600 000",
+          "debouches_cameroun": "Marché émergent, forte demande potentielle",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Département de Psychologie - Université de Yaoundé I", "ville": "Yaoundé"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "Université Paris X Nanterre - Psychologie du Travail", "pays": "France", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P076",
+          "nom": "Assistant Social / Éducateur Spécialisé",
+          "description": "Aide et accompagnement des personnes en difficulté sociale, familiale ou économique. Éducation des personnes en situation de vulnérabilité",
+          "niveau_entree": "BAC / GCE A/L",
+          "duree_formation": "3 ans",
+          "diplome": "Diplôme d'État d'Assistant Social (DEAS) / Diplôme d'Éducateur Spécialisé (DEES)",
+          "opportunites": ["Ministères sociaux (MINAS, MINPROFF)","ONG (CARITAS, PLAN, Save the Children)","Hôpitaux","Mairies","UNICEF","HCR"],
+          "salaire_cameroun_fcfa": "70 000 - 200 000",
+          "debouches_cameroun": "Très forte demande (vulnérabilités sociales nombreuses: réfugiés, orphelins, handicapés)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ENAM - Travail Social - Yaoundé", "ville": "Yaoundé"},
+              {"nom": "Centre Social de Formation - Yaoundé", "ville": "Yaoundé"}
+            ],
+            "prives": [
+              {"nom": "ISSED - Institut Supérieur des Sciences de l'Éducation", "ville": "Multiple"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "IRTS - Instituts Régionaux du Travail Social - France (Paris, Lyon, etc.)", "pays": "France", "continent": "Europe"},
+            {"nom": "ESTS - École Supérieure de Travail Social - Dakar", "pays": "Sénégal", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P077",
+          "nom": "Sociologue / Anthropologue",
+          "description": "Étude des sociétés humaines, des cultures, des comportements sociaux et des phénomènes culturels",
+          "niveau_entree": "BAC / GCE A/L",
+          "duree_formation": "5 à 8 ans",
+          "diplome": "Master / Doctorat en Sociologie ou Anthropologie",
+          "opportunites": ["Recherche académique","ONG","Gouvernements","Organisations internationales","Marketing (études consommateurs)"],
+          "salaire_cameroun_fcfa": "100 000 - 400 000",
+          "debouches_cameroun": "Marché limité mais porteur dans l'humanitaire et la recherche",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Département de Sociologie - Université de Yaoundé I", "ville": "Yaoundé"},
+              {"nom": "Département des Sciences Humaines - Université de Buea", "ville": "Buea"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "EHESS - École des Hautes Études en Sciences Sociales - Paris", "pays": "France", "continent": "Europe"},
+            {"nom": "University of Cape Town - Social Science", "pays": "Afrique du Sud", "continent": "Afrique"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "nom": "Transport, Logistique & Supply Chain",
+      "rang": 12,
+      "description": "Gestion des flux de marchandises et de personnes: transport multimodal, logistique, douane",
+      "professions": [
+        {
+          "id": "P078",
+          "nom": "Logisticien / Supply Chain Manager",
+          "description": "Planification et gestion des flux de marchandises depuis les fournisseurs jusqu'aux clients finaux",
+          "niveau_entree": "BAC / GCE A/L",
+          "duree_formation": "3 à 5 ans",
+          "diplome": "Licence / Master en Logistique et Transport",
+          "opportunites": ["Industries","Commerce international","ONG humanitaires (CICR, PAM)","Transport multimodal","Port de Douala"],
+          "salaire_cameroun_fcfa": "150 000 - 600 000",
+          "debouches_cameroun": "Très forte demande (port de Douala = 1er port en Afrique Centrale, transit régional)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "FSEG / ITG - Université de Douala - Logistique et Transport", "ville": "Douala"},
+              {"nom": "Université de Ngaoundéré - Gestion des Transports", "ville": "Ngaoundéré"}
+            ],
+            "prives": [
+              {"nom": "Plusieurs instituts privés de logistique et commerce à Douala", "ville": "Douala"}
+            ]
+          },
+          "etablissements_etranger": [
+            {"nom": "KEDGE Business School - Supply Chain et Logistique", "pays": "France", "continent": "Europe"},
+            {"nom": "Emlyon Business School - Logistique", "pays": "France", "continent": "Europe"},
+            {"nom": "ESCAET Dakar - Transport et Logistique", "pays": "Sénégal", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P079",
+          "nom": "Transitaire / Commissionnaire en Douane",
+          "description": "Gestion des formalités douanières pour l'importation, l'exportation et le transit des marchandises",
+          "niveau_entree": "BAC / GCE A/L + agrément douanier",
+          "duree_formation": "2 à 3 ans",
+          "diplome": "BTS en Commerce International / Agrément de Commissionnaire en Douane",
+          "opportunites": ["Sociétés de transit","Courtage maritime et aérien","Commerce international","Port de Douala"],
+          "salaire_cameroun_fcfa": "100 000 - 400 000",
+          "debouches_cameroun": "Très forte demande (trafic douanier intense)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Lycées Techniques - Section Commerce International", "ville": "Multiple"},
+              {"nom": "École des Douanes - Yaoundé (formation fonctionnaires)", "ville": "Yaoundé"}
+            ],
+            "prives": [
+              {"nom": "Écoles de transit et commerce privées - Douala", "ville": "Douala"}
+            ]
+          },
+          "etablissements_etranger": []
+        },
+        {
+          "id": "P080",
+          "nom": "Pilote de Ligne Aérienne",
+          "description": "Pilotage d'avions commerciaux de transport de passagers et de fret",
+          "niveau_entree": "BAC scientifique / GCE A/L Sciences + santé parfaite + bonne vue",
+          "duree_formation": "3 à 5 ans",
+          "diplome": "ATPL - Airline Transport Pilot Licence (PPL + CPL + IR + ATPL)",
+          "opportunites": ["Camair-Co","Air France","Ethiopian Airlines","Kenya Airways","Aviation d'affaires","Cargo"],
+          "salaire_cameroun_fcfa": "600 000 - 2 000 000+",
+          "debouches_cameroun": "Très forte demande, quasi-absence de pilotes camerounais",
+          "etablissements_cameroun": {
+            "publics": [],
+            "prives": [],
+            "note": "Aucune école de pilotage (vols pratiques) au Cameroun. L'INACOM (Yaoundé) assure la formation théorique ATPL uniquement."
+          },
+          "etablissements_etranger": [
+            {"nom": "ENAC - École Nationale de l'Aviation Civile - Toulouse", "pays": "France", "continent": "Europe"},
+            {"nom": "Ethiopian Aviation Academy - Addis Abeba", "pays": "Éthiopie", "continent": "Afrique"},
+            {"nom": "Florida Flight Training Centers - USA", "pays": "USA", "continent": "Amérique du Nord"},
+            {"nom": "SkyGuru Academy - Portugal", "pays": "Portugal", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P081",
+          "nom": "Capitaine de Navire / Officier de Marine Marchande",
+          "description": "Commandement et navigation de navires de commerce pour le transport maritime international",
+          "niveau_entree": "BAC scientifique / GCE A/L Sciences",
+          "duree_formation": "5 ans",
+          "diplome": "Brevet de Capitaine 200 / Brevet de la Marine Marchande (STCW)",
+          "opportunites": ["Marine marchande internationale","CAMRAIL Maritime","Plateformes pétrolières offshore","Commerce maritime"],
+          "salaire_cameroun_fcfa": "500 000 - 2 000 000+",
+          "debouches_cameroun": "Bonne demande (port de Douala, activités off-shore en expansion)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "INAM - Institut National de la Marine Marchande - Université de Douala", "ville": "Douala"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "ENMM - École Nationale de la Marine Marchande - Marseille", "pays": "France", "continent": "Europe"},
+            {"nom": "Nigerian Maritime Administration - Lagos", "pays": "Nigeria", "continent": "Afrique"},
+            {"nom": "World Maritime University - Malmö", "pays": "Suède", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P082",
+          "nom": "Contrôleur de la Navigation Aérienne",
+          "description": "Contrôle et gestion du trafic aérien pour assurer la sécurité des vols",
+          "niveau_entree": "BAC scientifique / GCE A/L Sciences",
+          "duree_formation": "3 à 4 ans",
+          "diplome": "Brevet de Contrôleur de la Circulation Aérienne",
+          "opportunites": ["CAMAC (autorité de l'aviation civile)","Aéroports (Yaoundé NSI, Douala, Garoua)"],
+          "salaire_cameroun_fcfa": "400 000 - 1 000 000",
+          "debouches_cameroun": "Postes rares mais bien rémunérés, recrutement par concours",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "INACOM - Institut National de l'Aéronautique du Cameroun - Yaoundé", "ville": "Yaoundé"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "ENAC - École Nationale de l'Aviation Civile - Toulouse", "pays": "France", "continent": "Europe"},
+            {"nom": "ASECNA - Dakar (formation sous-régionale)", "pays": "Sénégal", "continent": "Afrique"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "nom": "Sciences & Recherche Fondamentale",
+      "rang": 13,
+      "description": "Recherche fondamentale et appliquée dans les sciences exactes, naturelles et de la vie",
+      "professions": [
+        {
+          "id": "P083",
+          "nom": "Chercheur en Mathématiques",
+          "description": "Recherche et avancée des connaissances mathématiques fondamentales ou appliquées (algèbre, analyse, topologie, statistiques)",
+          "niveau_entree": "BAC C/D / GCE A/L Mathématiques",
+          "duree_formation": "8 à 12 ans (Licence + Master + Doctorat + PostDoc éventuel)",
+          "diplome": "Doctorat en Mathématiques",
+          "opportunites": ["Universités","CNRS (France)","Institutions financières (cryptographie, algorithmes)","Intelligence Artificielle","NSF","IRD"],
+          "salaire_cameroun_fcfa": "250 000 - 600 000",
+          "debouches_cameroun": "Marché académique limité, très forte valorisation internationale",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Département de Mathématiques - Université de Yaoundé I", "ville": "Yaoundé"},
+              {"nom": "AIMS Cameroun - African Institute for Mathematical Sciences - Limbe", "ville": "Limbe"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "Institut Henri Poincaré - Paris", "pays": "France", "continent": "Europe"},
+            {"nom": "MIT Mathematics Department", "pays": "USA", "continent": "Amérique du Nord"},
+            {"nom": "AIMS - African Institute for Mathematical Sciences (Ghana, Rwanda, Sénégal, Tanzanie)", "pays": "Multiple Afrique", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P084",
+          "nom": "Physicien",
+          "description": "Recherche sur les propriétés fondamentales de la matière, de l'énergie, et leurs interactions",
+          "niveau_entree": "BAC C/D / GCE A/L Sciences",
+          "duree_formation": "8 à 12 ans",
+          "diplome": "Doctorat en Physique",
+          "opportunites": ["Recherche académique","CERN","Industries (nucléaire, spatial, photonique)","Télécoms","Matériaux avancés"],
+          "salaire_cameroun_fcfa": "250 000 - 600 000",
+          "debouches_cameroun": "Marché académique principalement",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Faculté des Sciences - Université de Yaoundé I - Physique", "ville": "Yaoundé"},
+              {"nom": "Université de Dschang - Physique", "ville": "Dschang"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "Université Paris-Saclay - Sciences Fondamentales", "pays": "France", "continent": "Europe"},
+            {"nom": "CERN (stages et thèses)", "pays": "Suisse", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P085",
+          "nom": "Chimiste / Ingénieur en Chimie",
+          "description": "Étude des propriétés de la matière et des réactions chimiques, développement de nouveaux matériaux et produits",
+          "niveau_entree": "BAC C/D / GCE A/L Sciences",
+          "duree_formation": "5 à 10 ans",
+          "diplome": "Licence / Master / Doctorat en Chimie",
+          "opportunites": ["Industrie pharmaceutique","Pétrochimie","Agroalimentaire","Cosmétique","Matériaux","Environnement"],
+          "salaire_cameroun_fcfa": "150 000 - 500 000",
+          "debouches_cameroun": "Demande dans l'industrie et la recherche",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Faculté des Sciences - Université de Yaoundé I - Chimie", "ville": "Yaoundé"},
+              {"nom": "Université de Dschang - Chimie (meilleure au Cameroun dans ce domaine)", "ville": "Dschang"},
+              {"nom": "ENSAI - Université de Ngaoundéré - Chimie Industrielle", "ville": "Ngaoundéré"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "Université Montpellier 2 - Chimie", "pays": "France", "continent": "Europe"},
+            {"nom": "ETH Zurich - Chemistry", "pays": "Suisse", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P086",
+          "nom": "Biologiste / Biotechnologue",
+          "description": "Étude des organismes vivants, biotechnologies, biologie moléculaire et leurs applications",
+          "niveau_entree": "BAC C/D / GCE A/L Sciences",
+          "duree_formation": "5 à 10 ans",
+          "diplome": "Master / Doctorat en Biologie / Biotechnologie",
+          "opportunites": ["Recherche pharmaceutique","Agroalimentaire","Santé (diagnostic moléculaire)","OGM","Bioinformatique"],
+          "salaire_cameroun_fcfa": "150 000 - 500 000",
+          "debouches_cameroun": "Secteur en développement, bonne croissance attendue",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Faculté des Sciences - Université de Yaoundé I - Biologie", "ville": "Yaoundé"},
+              {"nom": "Université de Dschang - Biologie végétale et animale", "ville": "Dschang"},
+              {"nom": "FASA - Université de Dschang - Biotechnologies", "ville": "Dschang"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "Institut Pasteur de Paris", "pays": "France", "continent": "Europe"},
+            {"nom": "Université de Montpellier - Sciences du Vivant", "pays": "France", "continent": "Europe"},
+            {"nom": "Institut Pasteur de Dakar", "pays": "Sénégal", "continent": "Afrique"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "nom": "Sécurité, Défense & Forces de l'Ordre",
+      "rang": 14,
+      "description": "Protection des personnes, des biens et de l'État, maintien de l'ordre et sécurité nationale",
+      "professions": [
+        {
+          "id": "P087",
+          "nom": "Officier de l'Armée",
+          "description": "Défense nationale, maintien de la paix, gestion des crises sécuritaires et encadrement des troupes",
+          "niveau_entree": "BAC / GCE A/L (selon le grade: sous-officier ou officier) + conditions physiques",
+          "duree_formation": "3 à 5 ans (écoles militaires)",
+          "diplome": "Diplôme d'Officier / Brevet Militaire / Brevet d'État-Major",
+          "opportunites": ["Armée de Terre","Marine Nationale","Armée de l'Air","Gendarmerie","Maintien de la Paix ONU (MINUSMA, MONUSCO)"],
+          "salaire_cameroun_fcfa": "120 000 - 500 000",
+          "debouches_cameroun": "Recrutement par concours nationaux annuels",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "EMIA - École Militaire Interarmes de Yaoundé", "ville": "Yaoundé"},
+              {"nom": "EMA - École Militaire d'Application", "ville": "Yaoundé"},
+              {"nom": "École Navale - Limbe/Douala", "ville": "Douala"},
+              {"nom": "École de l'Air - Yaoundé", "ville": "Yaoundé"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "École Spéciale Militaire de Saint-Cyr", "pays": "France", "continent": "Europe"},
+            {"nom": "École de Gendarmerie de Melun", "pays": "France", "continent": "Europe"},
+            {"nom": "École Militaire Interarmes de Koulikoro", "pays": "Mali", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P088",
+          "nom": "Policier / Officier de Police Judiciaire",
+          "description": "Maintien de l'ordre public, lutte contre la criminalité et protection des citoyens",
+          "niveau_entree": "BEPC/GCE O/L (agent) ou BAC (officier) ou Licence (commissaire)",
+          "duree_formation": "2 à 4 ans selon le grade",
+          "diplome": "Diplôme d'Agent / Officier de Police / Commissaire de Police",
+          "opportunites": ["Police Nationale","Police Judiciaire (PJ)","Police des Frontières","Police des Moeurs","Sûreté nationale"],
+          "salaire_cameroun_fcfa": "80 000 - 300 000",
+          "debouches_cameroun": "Recrutement par concours nationaux (MINDEF et DGSN)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ENSP - École Nationale Supérieure de Police - Yaoundé", "ville": "Yaoundé"},
+              {"nom": "Centre de Formation des Personnels de la Sûreté Nationale", "ville": "Yaoundé"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "École Nationale Supérieure de Police de Lyon (ENSP France)", "pays": "France", "continent": "Europe"}
+          ]
+        },
+        {
+          "id": "P089",
+          "nom": "Sapeur-Pompier / Secouriste",
+          "description": "Lutte contre les incendies, secours aux personnes victimes d'accidents et protection civile",
+          "niveau_entree": "BEPC/GCE O/L minimum + excellentes conditions physiques",
+          "duree_formation": "1 à 2 ans",
+          "diplome": "Brevet de Sapeur-Pompier",
+          "opportunites": ["Corps de Sapeurs-Pompiers (CSP)","Sécurité industrielle","Sites pétroliers et miniers","Grandes entreprises"],
+          "salaire_cameroun_fcfa": "80 000 - 200 000",
+          "debouches_cameroun": "Recrutement par concours (CSP) - Effectifs insuffisants",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "École des Sapeurs-Pompiers - Yaoundé", "ville": "Yaoundé"},
+              {"nom": "Centres de Formation des Sapeurs-Pompiers dans les grandes villes", "ville": "Multiple"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": []
+        },
+        {
+          "id": "P090",
+          "nom": "Agent des Douanes",
+          "description": "Contrôle des marchandises et des personnes aux frontières, lutte contre la fraude et le trafic illicite",
+          "niveau_entree": "BAC / GCE A/L + concours ENAM Douanes",
+          "duree_formation": "2 à 3 ans",
+          "diplome": "Diplôme de l'ENAM - section Douanes / Impôts",
+          "opportunites": ["Direction Générale des Douanes","Postes frontaliers","Port de Douala","MINFI"],
+          "salaire_cameroun_fcfa": "100 000 - 350 000",
+          "debouches_cameroun": "Recrutement exclusif par concours ENAM",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ENAM - École Nationale d'Administration et de Magistrature - Section Douanes", "ville": "Yaoundé"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "OISD - Organisation Mondiale des Douanes - Centres de formation", "pays": "Belgique", "continent": "Europe"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "nom": "Énergie & Développement Durable",
+      "rang": 15,
+      "description": "Production, distribution et gestion durable de l'énergie (renouvelable, hydraulique, solaire, nucléaire)",
+      "professions": [
+        {
+          "id": "P091",
+          "nom": "Ingénieur en Énergie Renouvelable",
+          "description": "Conception, déploiement et gestion de systèmes d'énergie solaire, éolienne, hydraulique, biomasse",
+          "niveau_entree": "BAC C/D/E / GCE A/L Sciences",
+          "duree_formation": "5 ans",
+          "diplome": "Diplôme d'Ingénieur en Énergie Renouvelable / Génie Électrique option Énergie",
+          "opportunites": ["AES-Enéo","Électrification rurale (projets MINEE/MINEE-ER)","ONG énergie (SNV, GVEP)","Sociétés solaires (Camsol, Cameroon Solar)"],
+          "salaire_cameroun_fcfa": "200 000 - 700 000",
+          "debouches_cameroun": "Très forte demande (moins de 30% de la population a accès à l'électricité hors villes)",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ENSP Yaoundé - Génie Électrique / Énergie Renouvelable", "ville": "Yaoundé"},
+              {"nom": "Université de Ngaoundéré - Génie Électrique", "ville": "Ngaoundéré"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [
+            {"nom": "2iE - Institut International d'Ingénierie de l'Eau et de l'Environnement", "pays": "Burkina Faso", "continent": "Afrique"},
+            {"nom": "INSA Toulouse - Énergie", "pays": "France", "continent": "Europe"},
+            {"nom": "Université de Stuttgart - Ingénierie Énergétique", "pays": "Allemagne", "continent": "Europe"},
+            {"nom": "University of Cape Town - Energy Systems", "pays": "Afrique du Sud", "continent": "Afrique"}
+          ]
+        },
+        {
+          "id": "P092",
+          "nom": "Technicien en Électricité / Installateur Solaire",
+          "description": "Installation, câblage et maintenance des systèmes électriques et photovoltaïques",
+          "niveau_entree": "BEPC/GCE O/L ou BAC technique",
+          "duree_formation": "1 à 3 ans",
+          "diplome": "CAP / BTS en Électricité option Énergie Renouvelable",
+          "opportunites": ["Électrification rurale","Sociétés solaires","Chantiers BTP","Maintenance industrielle","Freelance"],
+          "salaire_cameroun_fcfa": "80 000 - 300 000",
+          "debouches_cameroun": "Très forte demande avec l'expansion du solaire au Cameroun",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Lycées Techniques - Section Électrotechnique", "ville": "Multiple"},
+              {"nom": "Centres de Formation Professionnelle (CFP)", "ville": "Multiple"}
+            ],
+            "prives": [
+              {"nom": "Centres de formation en énergie solaire privés", "ville": "Yaoundé/Douala"}
+            ]
+          },
+          "etablissements_etranger": []
+        }
+      ]
+    }
+  ]
+}

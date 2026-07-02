@@ -1,0 +1,293 @@
+/* --- INITIALISATION --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(to bottom, #050b1a 0%, #0a1931 50%, #15305b 100%);
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+}
+
+/* --- BOUTON RETOUR --- */
+.btn-retour {
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    color: rgba(255, 255, 255, 0.6);
+    text-decoration: none;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    z-index: 100;
+    transition: color 0.3s;
+}
+
+.btn-retour:hover {
+    color: #0ef;
+}
+
+/* --- DÉCORATIONS ILLUSTRATIVES (Style de l'image) --- */
+.night-decor {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.moon {
+    position: absolute;
+    top: 10%;
+    left: 15%;
+    width: 100px;
+    height: 100px;
+    background: radial-gradient(circle at 30% 30%, #4facfe 0%, #00f2fe 100%);
+    border-radius: 50%;
+    opacity: 0.2;
+    filter: blur(2px);
+}
+
+.cloud {
+    position: absolute;
+    background: rgba(21, 48, 91, 0.4);
+    border-radius: 50px;
+}
+.cloud.c1 { width: 250px; height: 80px; top: 15%; right: 10%; filter: blur(5px); }
+.cloud.c2 { width: 300px; height: 100px; bottom: 35%; left: -5%; filter: blur(8px); }
+.cloud.c3 { width: 200px; height: 70px; top: 40%; right: -2%; filter: blur(4px); }
+
+.star {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: #fff;
+    border-radius: 50%;
+    opacity: 0.4;
+}
+.star.s1 { top: 25%; left: 45%; }
+.star.s2 { top: 15%; left: 75%; }
+.star.s3 { top: 50%; left: 20%; }
+
+.mountain {
+    position: absolute;
+    bottom: -10px;
+    border-radius: 50% 50% 0 0;
+}
+.mountain.m1 { width: 60%; height: 250px; left: -10%; background: linear-gradient(to top, #061124, #0d2547); z-index: 2; opacity: 0.8; }
+.mountain.m2 { width: 70%; height: 200px; right: -10%; background: linear-gradient(to top, #040a16, #091a33); z-index: 3; }
+
+/* --- CONTENEUR DE CONNEXION --- */
+.login-box {
+    position: relative;
+    width: 100%;
+    max-width: 360px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 10;
+    padding: 20px;
+}
+
+/* Avatar stylisé de l'image */
+.avatar-container {
+    margin-bottom: 20px;
+}
+
+.avatar-gradient-border {
+    width: 110px;
+    height: 110px;
+    background: linear-gradient(to bottom, #00f2fe, #15305b);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 10px 25px rgba(0, 242, 254, 0.2);
+}
+
+.avatar-inner {
+    width: 102px;
+    height: 102px;
+    background: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.avatar-inner i {
+    font-size: 3rem;
+    color: #15305b;
+}
+
+/* Titres */
+.login-title {
+    font-size: 1.8rem;
+    color: #ffffff;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.login-subtitle {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.6);
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+form {
+    width: 100%;
+}
+
+/* Champs de saisie blancs comme sur l'image */
+.input-field {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.input-field input {
+    width: 100%;
+    padding: 14px 20px;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 30px;
+    font-size: 0.85rem;
+    color: #15305b;
+    font-weight: 600;
+    outline: none;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.input-field input::placeholder {
+    color: #a0aec0;
+    letter-spacing: 1px;
+}
+
+.input-field input:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 242, 254, 0.4);
+}
+
+/* Options (Remember / Forgot) */
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 25px;
+    padding: 0 10px;
+}
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.remember-me input {
+    display: none;
+}
+
+.custom-check {
+    width: 15px;
+    height: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 6px;
+    background: transparent;
+}
+
+.custom-check i {
+    font-size: 0.5rem;
+    color: transparent;
+}
+
+.remember-me input:checked + .custom-check {
+    background: #00f2fe;
+    border-color: #00f2fe;
+}
+
+.remember-me input:checked + .custom-check i {
+    color: #15305b;
+}
+
+.forgot-pass {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+}
+
+.forgot-pass:hover {
+    color: #00f2fe;
+}
+
+/* Bouton Outline épuré signature de l'image */
+.btn-submit {
+    width: 100%;
+    padding: 12px;
+    background: transparent;
+    color: #ffffff;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-radius: 30px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-submit:hover {
+    background: #ffffff;
+    color: #15305b;
+    border-color: #ffffff;
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.2);
+}
+
+/* Pied de page */
+.form-footer {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.create-account-link {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.6);
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.create-account-link:hover {
+    color: #00f2fe;
+    text-decoration: underline;
+}
+
+.error-box {
+    background: rgba(255, 74, 74, 0.2);
+    border: 1px solid #ff4a4a;
+    color: #ff9e9e;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    margin-bottom: 15px;
+    width: 100%;
+    text-align: center;
+}

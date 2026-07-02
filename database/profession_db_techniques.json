@@ -1,0 +1,186 @@
+{
+  "domaines_techniques": [
+    {
+      "nom": "Enseignement Technique & Industriel",
+      "professions": [
+        {
+          "id": "T001",
+          "nom": "Technicien Mathématiques et Techniques (Série E)",
+          "serie": "E",
+          "description": "Formation à mi-chemin entre les mathématiques pures et les techniques industrielles, ouvrant vers l'ingénierie par une voie plus appliquée que la série C.",
+          "niveau_entree": "BEPC, bon niveau en mathématiques",
+          "duree_formation": "3 ans (2nde à Terminale E), puis poursuite en école d'ingénieur ou IUT",
+          "diplome": "Baccalauréat série E",
+          "opportunites": ["Écoles d'ingénieurs", "IUT", "BTS techniques", "Classes préparatoires techniques"],
+          "salaire_cameroun_fcfa": "Non applicable (niveau lycée)",
+          "debouches_cameroun": "Ouvre vers les mêmes filières post-bac que la série C, avec une approche plus appliquée",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Lycées techniques disposant de la série E (réseau MINESEC)", "ville": "Toutes régions"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [],
+          "matieres_cles": ["mathematiques", "technique"],
+          "logique_requise": "fort"
+        },
+        {
+          "id": "T002",
+          "nom": "Technicien en Construction Mécanique (Série F1)",
+          "serie": "F1",
+          "description": "Conception, fabrication et maintenance d'ensembles mécaniques : machines-outils, systèmes de transmission, outillages industriels. Lecture de plans techniques et résistance des matériaux.",
+          "niveau_entree": "BEPC, aptitude pour le dessin technique et la mécanique",
+          "duree_formation": "3 ans (2nde à Terminale F1), puis BTS/DUT possible (2-3 ans)",
+          "diplome": "Baccalauréat technique série F1, puis BTS Construction Mécanique possible",
+          "opportunites": ["Industrie manufacturière", "Maintenance industrielle", "ALUCAM", "PME mécaniques", "Bureaux d'études techniques"],
+          "salaire_cameroun_fcfa": "80 000 - 250 000 (technicien débutant à confirmé)",
+          "debouches_cameroun": "Demande stable dans l'industrie et la maintenance, insertion professionnelle rapide possible",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ENSET Douala (Université de Douala) - département Génie Mécanique", "ville": "Douala"},
+              {"nom": "ENSET Kumba (Université de Buea)", "ville": "Kumba"},
+              {"nom": "Lycées techniques proposant la série F1", "ville": "Toutes régions"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [],
+          "matieres_cles": ["technique", "mathematiques"],
+          "logique_requise": "moyen"
+        },
+        {
+          "id": "T003",
+          "nom": "Technicien en Électronique (Série F2)",
+          "serie": "F2",
+          "description": "Conception, montage et maintenance de systèmes électroniques : circuits, composants, équipements de mesure et de communication.",
+          "niveau_entree": "BEPC, aptitude pour les sciences physiques et la manipulation",
+          "duree_formation": "3 ans (2nde à Terminale F2), puis BTS/DUT possible (2-3 ans)",
+          "diplome": "Baccalauréat technique série F2, puis BTS Électronique possible",
+          "opportunites": ["Télécommunications", "Maintenance électronique", "ENEO", "Industries électroniques", "Sociétés de télécoms"],
+          "salaire_cameroun_fcfa": "80 000 - 280 000 (technicien débutant à confirmé)",
+          "debouches_cameroun": "Bonne demande avec le développement des télécommunications et du numérique",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ENSET Douala (Université de Douala) - département Génie Électrique", "ville": "Douala"},
+              {"nom": "Lycées techniques proposant la série F2", "ville": "Toutes régions"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [],
+          "matieres_cles": ["technique", "sciences"],
+          "logique_requise": "moyen"
+        },
+        {
+          "id": "T004",
+          "nom": "Technicien en Électrotechnique (Série F3)",
+          "serie": "F3",
+          "description": "Installation, maintenance et gestion des systèmes électriques : réseaux électriques, machines électriques, automatismes industriels.",
+          "niveau_entree": "BEPC, aptitude pour les sciences physiques et la manipulation",
+          "duree_formation": "3 ans (2nde à Terminale F3), puis BTS/DUT possible (2-3 ans)",
+          "diplome": "Baccalauréat technique série F3, puis BTS Électrotechnique possible",
+          "opportunites": ["ENEO (électricité)", "Industries", "BTP (installations électriques)", "Maintenance industrielle"],
+          "salaire_cameroun_fcfa": "80 000 - 280 000 (technicien débutant à confirmé)",
+          "debouches_cameroun": "Forte demande, l'électricité étant un secteur stratégique au Cameroun",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ENSET Douala (Université de Douala) - département Génie Électrique, option Électrotechnique", "ville": "Douala"},
+              {"nom": "Lycées techniques proposant la série F3", "ville": "Toutes régions"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [],
+          "matieres_cles": ["technique", "sciences"],
+          "logique_requise": "moyen"
+        },
+        {
+          "id": "T005",
+          "nom": "Technicien en Génie Civil / BTP (Série F4)",
+          "serie": "F4",
+          "description": "Participation à la conception et au suivi de chantiers : bâtiments, routes, ouvrages d'art, sous la supervision d'ingénieurs.",
+          "niveau_entree": "BEPC, aptitude pour le dessin technique et les mathématiques appliquées",
+          "duree_formation": "3 ans (2nde à Terminale F4), puis BTS/DUT possible (2-3 ans)",
+          "diplome": "Baccalauréat technique série F4, puis BTS Bâtiment/Travaux Publics possible",
+          "opportunites": ["BTP", "MINTP (Ministère des Travaux Publics)", "Entreprises de construction", "Bureaux d'études"],
+          "salaire_cameroun_fcfa": "80 000 - 280 000 (technicien débutant à confirmé)",
+          "debouches_cameroun": "Très forte demande vu le programme national d'infrastructures",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ENSET Douala (Université de Douala) - département Génie Civil", "ville": "Douala"},
+              {"nom": "ENSTP - École Nationale Supérieure des Travaux Publics (poursuite d'études)", "ville": "Yaoundé"},
+              {"nom": "Lycées techniques proposant la série F4", "ville": "Toutes régions"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [],
+          "matieres_cles": ["technique", "mathematiques"],
+          "logique_requise": "moyen"
+        },
+        {
+          "id": "T006",
+          "nom": "Technicien en Administration / Gestion (Série G1)",
+          "serie": "G1",
+          "description": "Gestion administrative des entreprises et organisations : secrétariat de direction, gestion des ressources humaines, organisation administrative.",
+          "niveau_entree": "BEPC, aisance avec l'organisation et la communication écrite",
+          "duree_formation": "3 ans (2nde à Terminale G1), puis BTS/DUT possible (2-3 ans)",
+          "diplome": "Baccalauréat technique série G1, puis BTS Techniques Administratives possible",
+          "opportunites": ["Administrations publiques", "Secrétariat de direction", "Entreprises privées", "ONG"],
+          "salaire_cameroun_fcfa": "70 000 - 220 000 (technicien débutant à confirmé)",
+          "debouches_cameroun": "Demande stable dans le secteur tertiaire administratif",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ENSET Douala (Université de Douala) - département Techniques Administratives", "ville": "Douala"},
+              {"nom": "ENSET Kumba (Université de Buea) - filière Techniques Administratives", "ville": "Kumba"},
+              {"nom": "Lycées techniques proposant la série G1", "ville": "Toutes régions"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [],
+          "matieres_cles": ["langues", "litterature"],
+          "logique_requise": "moyen"
+        },
+        {
+          "id": "T007",
+          "nom": "Technicien en Gestion Quantitative (Série G2)",
+          "serie": "G2",
+          "description": "Comptabilité, gestion financière et analyse quantitative des entreprises : tenue de comptes, calculs de gestion, suivi budgétaire.",
+          "niveau_entree": "BEPC, bon niveau en mathématiques appliquées et rigueur",
+          "duree_formation": "3 ans (2nde à Terminale G2), puis BTS/DUT possible (2-3 ans)",
+          "diplome": "Baccalauréat technique série G2, puis BTS Comptabilité-Gestion possible",
+          "opportunites": ["Comptabilité d'entreprise", "Cabinets comptables", "Banques", "Administrations financières"],
+          "salaire_cameroun_fcfa": "80 000 - 250 000 (technicien débutant à confirmé)",
+          "debouches_cameroun": "Bonne demande, la comptabilité restant un besoin constant des entreprises",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "ENSET Kumba (Université de Buea) - Sciences et Techniques Économiques de Gestion", "ville": "Kumba"},
+              {"nom": "Lycées techniques proposant la série G2", "ville": "Toutes régions"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [],
+          "matieres_cles": ["mathematiques", "litterature"],
+          "logique_requise": "moyen"
+        },
+        {
+          "id": "T008",
+          "nom": "Technicien en Techniques Commerciales (Série G3)",
+          "serie": "G3",
+          "description": "Vente, marketing et techniques commerciales : négociation, prospection commerciale, gestion de la relation client.",
+          "niveau_entree": "BEPC, aisance relationnelle et communication",
+          "duree_formation": "3 ans (2nde à Terminale G3), puis BTS/DUT possible (2-3 ans)",
+          "diplome": "Baccalauréat technique série G3, puis BTS Techniques Commerciales possible",
+          "opportunites": ["Commerce", "Marketing", "Distribution", "Entreprises import-export"],
+          "salaire_cameroun_fcfa": "70 000 - 250 000 (technicien débutant à confirmé, variable selon commissions)",
+          "debouches_cameroun": "Demande constante dans le secteur commercial, dynamique avec le développement économique",
+          "etablissements_cameroun": {
+            "publics": [
+              {"nom": "Lycées techniques proposant la série G3 (réseau MINESEC)", "ville": "Toutes régions"}
+            ],
+            "prives": []
+          },
+          "etablissements_etranger": [],
+          "matieres_cles": ["langues", "litterature"],
+          "logique_requise": "faible"
+        }
+      ]
+    }
+  ]
+}
